@@ -346,3 +346,9 @@ integrity checks rather than silently changing the old material.
 Version 3.2.0 builds on 3.1.0 at commit 9646993. The [review](reviews/2026-11-26.md) records the primary passages, the treatment of PPF §§355–360, the revision to each of the ten references, and the resulting core. The supplied lecture selection was used for navigation. English remains the default language of the reconstructed perspective. Source files and scratch notes stay outside the package.
 
 [Current validation](validation.json) separates the targeted source checks, structural checks and unrun recognition. The committee-minute cases are prepared examples for a future configured recognition run. The previous release and its unrun search-service design remain accessible in Git history.
+
+## 2026-12-27 · The map stays open
+
+The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
