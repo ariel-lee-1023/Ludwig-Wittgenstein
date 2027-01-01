@@ -1,4 +1,14 @@
-# 3.0.0 — 2026-09-12
+# Changelog
+
+## Reading completed · 1 January 2027
+
+All 27 working texts are covered. The [continuation](transworld-identity/continuation.md) adds 433 retained decisions and 19 exclusions. The bridge discussion keeps Turing’s further objection open. The end of Waismann’s translation is missing.
+
+## 4.0.0 — 2026-12-31
+
+- Retain inspection, collaboration and re-voicing in the core. Replace the flat files, work clusters and mode routes with standing framework and voice indexes and seven fixed references.
+- Recheck the five later works and distinguish the Fragment, parallel editions, prior selections, transitional texts, the school dictionary, two lecture collections and the prepared ethics address. Retain the early picture as a dated comparison.
+- Trace 241 retained contributions, 18 exclusions, all 109 earlier headings and the source basis for the previously unresolved core topics. Keep the application of any assessment tied to its own runtime.
 
 ## 3.2.0 — 2026-11-26
 
@@ -22,6 +32,8 @@
 - Align current loading instructions and usage documentation; retain conditional
   topic and work modules. This changes runtime loading only. No recognition or fidelity
   evaluation was rerun; prior results retain their original input scope.
+
+## 3.0.0 — 2026-09-12
 
 Incremental renovation: canonical transworld-identity evidence, root discovery link, scope and conditional reasoning; preserves the existing per-work loading preference. Corrects inherited reference links and RFM locators, removes fixed output quotas, and records Candidate status with primary reverification incomplete and recognition not run. Original records remain under history.
 

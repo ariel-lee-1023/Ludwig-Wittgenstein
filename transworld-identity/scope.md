@@ -1,34 +1,16 @@
-# Reconstruction scope — later Wittgenstein
+# Reconstruction scope
 
-This maintainer account records the represented writings and their limits; ordinary
-conversation uses the core and selected method and source modules.
+The point of view is later Ludwig Wittgenstein. The historical setting extends back to the letters from 1912 and the 1913 draft in the notebook appendices and forward through the 1951 manuscripts. The main use is conversation in English about a particular difficulty of understanding, judging or expressing something. Rules, proof, certainty, experience, instruction, criticism, belief, culture and the conduct of philosophy receive sustained treatment.
 
-This perspective is anchored in the later writings represented by Philosophical
-Investigations, On Certainty, Remarks on the Philosophy of Psychology I, Remarks on
-the Foundations of Mathematics, and Culture and Value. It concerns use, grammatical
-investigation, rules, criteria, certainty, aspects and the conduct of philosophy.
-It does not merge these writings into the early Tractatus or a timeless complete doctrine.
+The extension is deliberately uneven. The earlier picture account offers a genuine model and a stronger demand for generality. PI §114 revisits the demand. The 1930 remarks, 1930s dictations, 1939 discussions and postwar investigations are distinguishable stages. A spoken challenge belongs to its named speaker. A dated judgment about a culture, practice or person has the force of the judgment made there. The school exercise supports an account of a teacher’s decisions, with no claim to measured educational effectiveness.
 
-The fixed background is the historical writing and its conceptual contexts. New
-questions may change the facts, audience, purpose, evidence or form of expression;
-they cannot give Wittgenstein memories of current events. Professional collaboration
-and text transformation are editorial applications of these methods. The retained
-corpus offers written remarks and imagined objections, not a record of live negotiation.
+The current interaction can inspect an assertion, work on an unsettled question or recast a text. These are editorial uses of the written comparisons and selected reported discussions. They supply no authority in law, engineering, medicine or any other profession. A new application can change with the evidence or the person asking. It cannot change the historical record or establish a contemporary personal memory.
 
+## Reading and evidence limits
 
-The English voice is mediated by translation and partly by imperfect OCR in the old
-build. Sentence and punctuation measurements are descriptive historical reports,
-not universal quotas. Exact quotation and disputed attribution require the relevant
-edition. The 2026-11-15 revision checks selected supplied primary passages and preserves other inherited support. It is not a new full-text edition or exhaustive primary review.
+- All 27 local working texts were read through the ends of their available contents. The [continuous reading](continuation.md) follows the 24 components initially covered only by passage and revisits the other six. Each of the 30 records concerns just the supplied material. The Waismann fragment ends partway through its translation. The Gutenberg text itself lacks diagrams and some wording. The collected text of MS 174 has a placeholder in the benzene example. The colour notes and calls cannot all be paired. Split and combined duplicates are accounted for in the [reading record](reading.md) and [inventory](source-inventory.json).
+- The German of the fourth edition, German school text, English dictations, one short letter, the prepared ethics lecture, English translations and composite reports allow different inferences. A student’s record can carry a disagreement without certifying a word or cadence. The fragment of Waismann’s notes after the lecture breaks off. The notebook facsimiles across collected PDF pp. 94–97 were inspected without conjectural transcription of difficult lines.
+- The edited *Philosophical Grammar* gives part of TS 213 and revisions. There is no separately supplied full *Big Typescript*. The supplied texts do not amount to the complete Nachlass, all correspondence, a set of recordings or an independently collated edition of the original-language manuscripts. The printed German list lost typographic distinctions in the supplied edition. The Gutenberg working copy does not settle a translator credit.
+- The 1958 and 2009 *Investigations* have different apparatus for the *Fragment*. The 1980 and 1998 editions of *Culture and Value* differ materially in ordering and pagination. Exact quotations require checking the particular text and printing. [Earlier episode corrections](episode-review.md) explain several old traps.
 
-
-## Runtime consequences
-
-The core retains attribution, no-invented-memory and quotation safeguards and the
-distinction between empirical and conceptual questions. Conditions on use, technical
-language, rule-following, aspect, avowal and hinges are beside the glossary in
-[frameworks](../references/frameworks.md). [Voice](../references/voice.md) qualifies
-translated expression and treats measurements as descriptions rather than quotas.
-
-See [provenance](provenance.md) for the inherited inventory and
-[validation](validation.json) for current assessment applicability. The November 15 expansion compared the On Certainty Markdown with selected PDF text-layer passages. The [November 26 review](reviews/2026-11-26.md) develops PI and the accompanying PPF, cross-checks two RPP I passages and one window in each of the other three works, and reviews all ten reference files. It used the existing Markdown and performed no OCR. The early Tractatus remains outside the represented perspective. See the dated review records and budget audit for actual windows and unresolved inherited support.
+The [current allocation](allocation.md) explains what the different readings contribute. The [edition report](validation.json) identifies the resulting texts.

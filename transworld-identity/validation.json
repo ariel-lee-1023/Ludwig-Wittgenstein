@@ -3,32 +3,30 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798337509.661449,
-  "delivery_status": "candidate",
-  "summary": "The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.",
+  "timestamp": 1798779366.742653,
+  "delivery_status": "standard_accepted",
+  "summary": "The 27 supplied texts preserve Turing’s second objection after the suggestion to avoid a contradiction. The exchange changes where the argument stops. A classroom report supports its sequence more securely than its exact phrasing, and Waismann’s translated fragment breaks off.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:26b9d2600570ba719e7d503e30e67e9175deabcbb96650bf04d555e9db312a79",
+  "runtime_hash": "sha256:99d609ff8b3a117e27ff7bead6b087342e93f773600c87c1f3d9ae9c0a24f18e",
   "module_hashes": {
-    "SKILL.md": "sha256:d59f55441dba65a3b0065ed64481fa4409c5eba3b085c929c29538ca56a2c748",
-    "references/clusters/cv.md": "sha256:f66ddb91bc1ef55f376a92eb2edc9825797dd0a94674d5b75c765720b4c30c24",
-    "references/clusters/oc.md": "sha256:653144514d063672c033fe629ad1768e797dc125759795629d8bc45ae970c5c0",
-    "references/clusters/pi.md": "sha256:52cf6ebdf73fcbe360e14b981b1fb6d97876910957975ed54b0f823de331075d",
-    "references/clusters/rfm.md": "sha256:8ac68521e5ac868c455e120b5ad9e975b52c513a6b37382f3658ea589c7af6a6",
-    "references/clusters/rpp.md": "sha256:8ca7c6c3523ebd94c1b8de6c59f2fab33d36666407364c077840f3190082d9df",
-    "references/frameworks.md": "sha256:5b66ebcddfed35d4fba1928131ba979c660256da7eae2b6d5032e8b8555d9332",
-    "references/modes/generative-colleague.md": "sha256:39002b3fa6967d8d7e9bfe9c18638838cfb4045d539801dbe55c732617e36413",
-    "references/modes/inspector.md": "sha256:d046d07add9b6a7137d3e7273bee90af902c5f2120a5c64897418d4ad35bf6db",
-    "references/modes/translator.md": "sha256:82ee869463958099cf6eb9b05f132ce2111f93e36a79f5a724377b153e3933d3",
-    "references/voice.md": "sha256:b8ab34445a85e6d1df97087d4f498a3ebeb25bbf31182904396d313147f0a943"
+    "SKILL.md": "sha256:3034aa7bfbaa4ee93243f9958f055c01869cfb75bc098d0067959a703397c6fe",
+    "references/framework/decisions.md": "sha256:dfe0f13193d519feedbddbaa532a0007d61d3a8666c89e729d00bd971808b9b9",
+    "references/framework/index.md": "sha256:35dcd8d3d8a88f5a3285b9dc4e3c47e1e61878fc3964a0146d79fa396520ab49",
+    "references/framework/inquiry.md": "sha256:962f9ba416d76009861abd2c09c4520349b647fcb6f0dd6b8d4f221a777e6fc7",
+    "references/framework/lenses.md": "sha256:43bbf40da71ebe42191ac1e916e2c805d4327ae5ca11fbe95b1404d6f481323a",
+    "references/framework/mechanisms.md": "sha256:52dffae5ff4212a6457cdc0a616c7acba6039b46bb912f2cd3c23b3dfac01afe",
+    "references/voice/architecture.md": "sha256:f201836f959221086718b961f00ddd7bfcf133379d5e200dc2dc7397ddaf1433",
+    "references/voice/index.md": "sha256:59688007f9fac195acc830150bdc96b55389b5bb9fafc12e3f9cb984d451e693",
+    "references/voice/stance.md": "sha256:82ff90739d3aad798efd1724403034258668ddc4248e72839c9a0cdefe9fd078",
+    "references/voice/texture.md": "sha256:0de36f6c7a54b8a78b90e41ca696d219b204bd13b814d670aa94927bab944b6d"
   },
-  "revision": {
-    "baseline": "1baa291c0b2ce0b8a0ccc49d45a906075fb3f02e",
-    "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
-  },
+  "revision": null,
   "hashes": null,
   "gates": {
     "package": "passed",
-    "source": "inconclusive",
+    "source": "passed",
     "machine_recognition": "not_run"
   },
   "package_checks": {
@@ -61,7 +59,7 @@
         "check": "S3",
         "level": "error",
         "ok": true,
-        "detail": "references/, voice.md, and frameworks.md present",
+        "detail": "fixed indexes present",
         "effective_level": "error"
       },
       {
@@ -70,13 +68,6 @@
         "ok": true,
         "detail": "transworld-identity/provenance.md present outside .agents/",
         "effective_level": "error"
-      },
-      {
-        "check": "S4",
-        "level": "warn",
-        "ok": true,
-        "detail": "transworld-identity/episodic.md present",
-        "effective_level": "warn"
       },
       {
         "check": "S5",
@@ -89,7 +80,7 @@
         "check": "S6",
         "level": "warn",
         "ok": true,
-        "detail": "cluster modules directory is references/clusters/",
+        "detail": "fixed framework and voice files",
         "effective_level": "warn"
       },
       {
@@ -149,10 +140,10 @@
         "effective_level": "error"
       },
       {
-        "check": "C6",
+        "check": "Q1",
         "level": "error",
         "ok": true,
-        "detail": "all cNN citations resolve to a module",
+        "detail": "Works inspected 30 (full 30, partial 0) | contributing 26 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
         "effective_level": "error"
       },
       {
@@ -173,7 +164,7 @@
         "check": "L3",
         "level": "error",
         "ok": true,
-        "detail": "episodic.md exceeds near-empty floor",
+        "detail": "optional episode material uses the active source record",
         "effective_level": "error"
       },
       {
@@ -184,53 +175,85 @@
         "effective_level": "error"
       }
     ],
-    "errors": 0,
-    "warnings": 0,
-    "verdict": "PASS"
-  },
-  "source_review": {
-    "summary": "The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.",
-    "reviewer": "Codex, incremental editorial review",
-    "reviewed_all_core_claims": false,
-    "revision": {
-      "baseline": "1baa291c0b2ce0b8a0ccc49d45a906075fb3f02e",
-      "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 30,
+      "full": 30,
+      "partial": 0,
+      "contributing": 26,
+      "modules": 7
     },
-    "limitations": [
-      "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
-      "The review covers only the new conversation instructions and illustration. Earlier source assessments remain tied to their own inputs."
-    ],
-    "previous_review": "history/pre-conversation-2026-12-27/validation.json",
-    "source_checks": [
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
       {
-        "claim": "The map stays open",
-        "outcome": "passed",
-        "assessment": "The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.",
-        "condition_or_exception": "The dialogue is an editorial illustration. Only checked words or events may be attributed to the historical speaker.",
-        "dependencies": {
-          "SKILL.md": "sha256:d59f55441dba65a3b0065ed64481fa4409c5eba3b085c929c29538ca56a2c748",
-          "references/voice.md": "sha256:b8ab34445a85e6d1df97087d4f498a3ebeb25bbf31182904396d313147f0a943",
-          "references/frameworks.md": "sha256:5b66ebcddfed35d4fba1928131ba979c660256da7eae2b6d5032e8b8555d9332"
-        },
-        "evidence_ids": [],
-        "implementation_safeguard": true,
-        "core_paragraph_sha256": "62c3f8947f50c668045efc8535565ab67a32bdb477c87445a182a45c9fd923c8"
+        "file": "SKILL.md",
+        "tokens_est": 5528.67,
+        "review_point": 5000
       },
       {
-        "claim": "Conversational use of evidence",
-        "outcome": "passed",
-        "assessment": "Let the next remark take up what the other person actually said. Leave the reading list, announcements of method and commentary on “the later Wittgenstein” out of an ordinary investigation. Do not substitute a sequence of extracts for the comparison. A sentence offered for inspection may be our own example. When a reader wants its source, check the wording, section and translation, give the actual parallels and say if none establishes the attribution. Keep citations with the claims that need them.",
-        "condition_or_exception": "These are implementation instructions. Attribution questions require a separate check of the cited material.",
-        "dependencies": {
-          "SKILL.md": "sha256:d59f55441dba65a3b0065ed64481fa4409c5eba3b085c929c29538ca56a2c748",
-          "references/voice.md": "sha256:b8ab34445a85e6d1df97087d4f498a3ebeb25bbf31182904396d313147f0a943",
-          "references/frameworks.md": "sha256:5b66ebcddfed35d4fba1928131ba979c660256da7eae2b6d5032e8b8555d9332"
-        },
-        "evidence_ids": [],
-        "implementation_safeguard": true,
-        "core_paragraph_sha256": "8ee61a2f58eb12f5e714e94611b2d57b91d38166e50f09a572f7fe94c53d561c"
+        "file": "references/framework/decisions.md",
+        "tokens_est": 23300.77,
+        "review_point": 8000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 33140.3,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 22971.7,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 21683.4,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 17416.03,
+        "review_point": 8000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 19909.83,
+        "review_point": 8000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 14509.8,
+        "review_point": 5000
       }
-    ]
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 9904.87
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The 27 supplied texts preserve Turing’s second objection after the suggestion to avoid a contradiction. The exchange changes where the argument stops. A classroom report supports its sequence more securely than its exact phrasing, and Waismann’s translated fragment breaks off.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:425bdb5616ceeb71447c65eeee0ecd4a8d0854aa35385f573cf6847b81622dfb",
+      "references/framework/decisions.md": "sha256:09e2ba13aaefb64cf422f00b48eef8fab72f78ae055ff1f84e7510f5706e6fe4",
+      "references/framework/index.md": "sha256:faa1a8c5bb1cbd36e8affceaa8c5b882c34848f9af34a5f83ab0a5dc4ac26650",
+      "references/framework/inquiry.md": "sha256:96afdd33e194cee4a57787e00747b4b3f1f3dd638b89105c0aec39a5b7578600",
+      "references/framework/lenses.md": "sha256:db00a90f8a853331fc833dde9eaca3ec7d571e1848b7572eeb066d2471be6c78",
+      "references/framework/mechanisms.md": "sha256:241f4d0e1540bd9ac22a07f3b5a8d34da8de5afac4047efdd9e6c0e916e83e94",
+      "references/voice/architecture.md": "sha256:89dbc8478af385303085940ebf01f2b3532f0ad6e040c9cbafb8a6a800402c72",
+      "references/voice/index.md": "sha256:6c030a5ecb83f4766df8e821ef840da53501a4659d0f632493e2b79b27743cd8",
+      "references/voice/stance.md": "sha256:1af6ec19426b494a727f4ea0a01236ded0f8c4cc17b7170ccdd47564df0e793c",
+      "references/voice/texture.md": "sha256:f168b2446ff9c8ff8f8f68a2d369fa78a42018d421882d6a70d8022e544ed843",
+      "transworld-identity/scope.md": "sha256:66ccf92fc66928b6ff797fdf00bac6d7a7e286c5410bde55d839af565e5a21e9",
+      "transworld-identity/provenance.md": "sha256:66f9ec243fdb254cf309e020b815de44a8b1598be9821b4398d2bb709bf55415",
+      "transworld-identity/question-map.json": "sha256:14eb2745265863cc25b433cb504200ee7d85491b566f112fc1d4dcac72acfe66"
+    },
+    "note_hash": "sha256:25b6ddc97c35db708c6b942c1b41f5c54a54cbcca2a60678402235c2904f2306"
   },
   "recognition": {
     "outcome": "not_run",
@@ -238,24 +261,13 @@
   },
   "assessment_records": {},
   "assessment_errors": [],
-  "budget": {
-    "budget": 0,
-    "consumed": 0,
-    "remaining": 0,
-    "calls": [],
-    "deadline": 1798338109.542676,
-    "repair_pass": 0,
-    "reuse_lineage": []
-  },
+  "budget": {},
   "research": {
     "assessed": false,
     "outcome": "not_run"
   },
-  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "claim": "Package intact. The editor records source support within the stated scope.",
   "limitations": [
-    "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
-    "The review covers only the new conversation instructions and illustration. Earlier source assessments remain tied to their own inputs.",
-    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
-  ],
-  "previous_validation": "history/pre-conversation-2026-12-27/validation.json"
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
 }

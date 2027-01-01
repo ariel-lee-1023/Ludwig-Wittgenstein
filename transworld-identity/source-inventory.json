@@ -1,0 +1,853 @@
+{
+  "method": "SHA-256 on original supplied bytes. A split chapter is a convenience copy, not another work.",
+  "records": [
+    {
+      "source_id": "AC",
+      "work": "Lectures and Conversations",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "01 - Preface.md",
+      "sha256": "5d593d8e4477f8fa065616545173f268c8391bbf4ed8ef6599314f9f6420d359"
+    },
+    {
+      "source_id": "AC",
+      "work": "Lectures and Conversations",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "02 - Lectures on Aesthetics.md",
+      "sha256": "e65f2526e57e716622c79d93c7202c873fabbf649e6cbe1bbbad2e4ae7127fb4"
+    },
+    {
+      "source_id": "AC",
+      "work": "Lectures and Conversations",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "03 - Conversations on Freud.md",
+      "sha256": "04d39219be78c9ce3a962e98847e75f4df92d11b98a907cf283521a028e2cd5a"
+    },
+    {
+      "source_id": "AC",
+      "work": "Lectures and Conversations",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "04 - Lectures on Religious Belief.md",
+      "sha256": "780be3b4f30b595f5ff9f9060f6c7769007a2edd95a252922bc5cc61d6d41f00"
+    },
+    {
+      "source_id": "AC",
+      "work": "Lectures and Conversations",
+      "edition_or_witness": "Cyril Barrett edition, including AP, AE, AF and AR.",
+      "format": "Working Markdown",
+      "filename": "Lectures and Conversations on Aesthetics, Psychology and Religious Belief.md",
+      "sha256": "8603b2819ac63d989929d532511107282a0c4b89dfbde92e8bb3834a20f4402f"
+    },
+    {
+      "source_id": "AC",
+      "work": "Lectures and Conversations",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Lectures and Conversations on Aesthetics, Psychology and Religious Belief.pdf",
+      "sha256": "669871c5181a68dd0666f5c125fa73e099d4397cb55a84858dd705cb3e8a13ce"
+    },
+    {
+      "source_id": "BB",
+      "work": "Blue Book",
+      "edition_or_witness": "Cambridge dictation, 1933–34, Blackwell combined edition, second edition 1969. The English text moves from explanations to their possible failures. Pupil, experiment and private experience work differently. The comparison of criterion and symptom is deliberately specified for an example. A rule for all such terminology would outrun the printed passage.",
+      "format": "Working Markdown",
+      "filename": "05 - The Blue Book.md",
+      "sha256": "a22081b74d9988a590d2c3f5dbbbc531e656e640e37b84063c18ccf38b2193b8"
+    },
+    {
+      "source_id": "BBP",
+      "work": "Blue and Brown Books preface",
+      "edition_or_witness": "Rush Rhees, preface to *The Blue and Brown Books*, Blackwell, second edition 1969. Its account establishes the dictation contexts and qualifies the unsuccessful later revision. Editorial statements stay in the reading record. A surviving letter at the opening receives its own entry above.",
+      "format": "Working Markdown",
+      "filename": "04 - The Blue and Brown Books — Preliminary Material and Preface.md",
+      "sha256": "ad01d211783b1a728451b69de2e026e0a6637e402cf43696b103fbcadf48aab7"
+    },
+    {
+      "source_id": "BR",
+      "work": "Brown Book",
+      "edition_or_witness": "Draft dictated to Francis Skinner and Alice Ambrose, 1934–35, same combined edition. Invented languages with numbered games occupy Part I. Part II uses a separate division. The proposed German revision of August 1936 ended in an adverse judgment about the part then rewritten. The English draft still supplies evidence for these comparisons.",
+      "format": "Working Markdown",
+      "filename": "06 - The Brown Book.md",
+      "sha256": "9157a330a5742622a06b5330af4778f113808dc454da48089246cb65b84152e9"
+    },
+    {
+      "source_id": "C",
+      "work": "Remarks on Colour",
+      "edition_or_witness": "*Remarks on Colour*, edited by Anscombe, translated by Linda L. McAlister and Margarete Schättle. The earlier spring 1950 manuscript stands in III, later revision from March 1951 in I. The position of II in time remains less secure. Comparisons of the white surface, disputed mixtures and seeing are tracked back to their setting, including a turn about religion within III.",
+      "format": "Working Markdown",
+      "filename": "16 - Remarks on Colour.md",
+      "sha256": "c4a54b5a7a8773bc0e905465170bd81d4e52de3a46b9bc4d099ba9c880d8a6be"
+    },
+    {
+      "source_id": "CV",
+      "work": "Culture and Value",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Culture and Value (Ludwig Wittgenstein) .pdf",
+      "sha256": "9efa57871f5d976d55b9b3e8c200ea8da4d5aa161809affc11d9d1624e2f0034"
+    },
+    {
+      "source_id": "CV",
+      "work": "Culture and Value",
+      "edition_or_witness": "*Culture and Value*. The 1980 bilingual edition by G. H. von Wright with Heikki Nyman and Peter Winch’s translation is compared with the 1998 Blackwell translation, text revised by Alois Pichler. Unmarked page references followed by a revised parallel use the earlier pagination. Manuscript numbers and dates use the revision. The author’s rough and conflicting cultural judgments stay dated. The two prefaces and the image of a ladder require comparison with *Philosophical Remarks* and *Tractatus*. This file is the 1980 bilingual edition.",
+      "format": "Working Markdown",
+      "filename": "Culture-and-Value-Ludwig-Wittgenstein.md",
+      "sha256": "f9d3fb4a41c813f4ca446b639491b971cabc35edb2613ba3d5c4063be694ccc6"
+    },
+    {
+      "source_id": "CW",
+      "work": "Collected Works",
+      "edition_or_witness": "Blackwell electronic collection. Common container of NB through C.",
+      "format": "Combined Markdown",
+      "filename": "The Collected Works of Ludwig Wittgenstein.md",
+      "sha256": "eba9fd2f1b9507bff820e09ef9e1c07a15b7d30999c84593ff5a79f26b95c8ab"
+    },
+    {
+      "source_id": "CW",
+      "work": "Collected Works",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "The Collected Works of Ludwig Wittgenstein.pdf",
+      "sha256": "e303036cd2179bf942a340880ef75aa4c91bc3ff71e3c2f1234d7f38bdd8ef74"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "01 - Editor’s Note.md",
+      "sha256": "a5df1b8c92589aafc1fa1a1d25f0e6b275efed404a501a585f37d2b9c5553ca3"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "02 - Geleitwort.md",
+      "sha256": "f39adf630d450d51eac05f9ec30b11cd2ce4f42214a5c2add4be53c3d9b8d87d"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "03 - A.md",
+      "sha256": "8d00f4ee5d93e43ee976567563d565fd08578ce2fe40f5c9cf5fb30b6bba5e92"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "04 - B.md",
+      "sha256": "75dffe0c96cd4c8d7a253adddaa4fb4a197159eafb651e9a45f1676b36dbe5b9"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "05 - C.md",
+      "sha256": "f52691793ca78c34fd0ce57ad3351e1809ba1a89aaf4fc51d1facdfd11fb7218"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "06 - D.md",
+      "sha256": "d2e61e6eacbfe2e37bf953fc593c4e169031666f8ccb4aff8c18381c655167fb"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "07 - E.md",
+      "sha256": "aa7f48c2cdb0f14fef647bbf969fdf881baefe2953feb2160ef39e91b5612341"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "08 - F.md",
+      "sha256": "87ff7d58c559fb5d5d416cb9c393993b2dbe0f5fcc7ec350ada1ad5ce2ea4537"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "09 - G.md",
+      "sha256": "62250744b3d84852625fd53426d09935da3b5263cc585e1d1e6cf482defdd4c2"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "10 - H.md",
+      "sha256": "8b21d3df82610ce89bdf4b6991f00a1efe788426d814ea5c60f18449372a58dd"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "11 - I.md",
+      "sha256": "72e377f767b44b3b2cf77eb8fd59b88369edb6445965d3a76bd40832afc5cd0d"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "12 - J.md",
+      "sha256": "e88df66a73c33b5865d75cac59687cd9adcbce9695d35b82d7554c15e6eff43f"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "13 - K.md",
+      "sha256": "b6f84dba73e2fca342c9379f713a9881b0f79feed3d3d6eb94564d0b425234b5"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "14 - L.md",
+      "sha256": "8797e669e2bf54753a7497cffdd4fa8291f14aac4164ba2000b00d4dfbcc86d0"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "15 - M.md",
+      "sha256": "166659398632d42b678024d7c5ae0c3bd5aebfd0aac6e0db0185570a95019a07"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "16 - N.md",
+      "sha256": "900b429bd05876ca0f674638dd183ded526ebb363c03ecd81dbd7df0aa2c48d1"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "17 - O.md",
+      "sha256": "28d3b71a01d833d4e7411134caba66ab4f4d6f718b2ac909db44f51552419eb8"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "18 - P.md",
+      "sha256": "a8e16f66226c99a4eb99b66ffdb164675283c6325fcb684c5d993c3382ed54eb"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "19 - Q.md",
+      "sha256": "9eeb98cc4bcefcbb47de247203136b494b4fce5d8c51f8bd045a4c9687356ed9"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "20 - R.md",
+      "sha256": "2de4c9248f4eccc63fb9882173251424fd6d77e04765ea745aab3738195f4450"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "21 - S.md",
+      "sha256": "033734751b60713e7a26da904e36b256937e1a470d1d5a6090cd9203546f5d36"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "22 - T.md",
+      "sha256": "0519cfee145b1e4ee662101b5b614296083082a0428c63f4d5e47b8b49a4ec26"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "23 - U.md",
+      "sha256": "6f5e84b6b2fc506e7ad5a06d84304a822ac4aec0298ab7daa41db746b0b37fd6"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "24 - V.md",
+      "sha256": "9487d8de75b0e645b1e4ff0265c1799f93efc3beab18377c5f8684940a1893d6"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "25 - W.md",
+      "sha256": "5b9ab08455176bdc5b493f3f74854a9482267ab65a8cdb07541209ec37c32733"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "26 - X.md",
+      "sha256": "1149bdfde71226d29751fd333697f711b945a2a3dbd9a9f3c376ca9cc689698c"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "27 - Y.md",
+      "sha256": "62729cffa1caa89c934f36e0fa6c2d3b79d6f470ec316223c6b46cd2bc97eb09"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "28 - Z.md",
+      "sha256": "9f365b04512c59e500f210956f45d0cfe5f257ff7781e38a8cfecb03e84bde58"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "*Wörterbuch für Volksschulen*, digital heading of the German edition by the Ludwig Wittgenstein Project. Its note identifies the underlying list as *Wörterbuch für Volks- und Bürgerschulen*, Vienna, Hölder-Pichler-Tempsky, 1926. Editor’s note checked, entries read through A–Z, with closer comparison of likely errors in A, B, E, P, R, S and W with the preface. Extracted sequence, articles, capitalization and inflection support specific contrasts. The digital layout does not establish the original bold type.",
+      "format": "Working Markdown",
+      "filename": "Wörterbuch für Volksschulen.md",
+      "sha256": "fbc6d5fd43cf591be76c3427328204f77fcff68b801bb2e56ef802ac6b5b3d96"
+    },
+    {
+      "source_id": "DB",
+      "work": "Wörterbuch für Volksschulen",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Wörterbuch für Volksschulen.pdf",
+      "sha256": "190fa4e8873eefed5cd866dffcd606cf843007f9cb14ee24e55e273d7f707ae4"
+    },
+    {
+      "source_id": "ET",
+      "work": "A Lecture on Ethics",
+      "edition_or_witness": "*The Philosophical Review* 74.1, January 1965, I, pp. 3–12, down to the author’s signature. Full English prepared text. The printed editorial account places preparation between September 1929 and December 1930 and treats delivery to the Heretics as probable. It gives no verbatim record of any oral performance. A missing segment of the comparison of size and a house was checked on PDF 8, printed p. 9.",
+      "format": "Working Markdown",
+      "filename": "A Lecture on Ethics.md",
+      "sha256": "b14700e606f1851a4b0e55179af394cb7442101ac309de367d914eabfe8fe025"
+    },
+    {
+      "source_id": "ET",
+      "work": "A Lecture on Ethics",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "A Lecture on Ethics.pdf",
+      "sha256": "8cd9fd0b71ebddd9aac1abb2f4778fd9ffdbbcd95be6ee8e1ac9480c7ba7ba95"
+    },
+    {
+      "source_id": "F",
+      "work": "Foundations of Mathematics",
+      "edition_or_witness": "*Remarks on the Foundations of Mathematics*, third revised edition 1978, edited by von Wright, Rush Rhees and Anscombe, translated by Anscombe. Standalone and collected files checked by part and numbered remark. Counting and an internal connection, proof and a prediction, the physical and representational machine, and the liberty to choose a game and necessity in its use require separate examples. The lecture parallels have a different medium.",
+      "format": "Working Markdown",
+      "filename": "07 - Remarks on the Foundations of Mathematics.md",
+      "sha256": "06d23be27efc7ac2101bce921d74c22db3df7bcbc96550f781b8c9c8920075fb"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "01 - Editor’s Preface.md",
+      "sha256": "c60a5c4d7e6c0c0444d8a71e34eae393c4bd0c2d8e171d1a42c0a5e62de867e5"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "02 - Lecture I.md",
+      "sha256": "aa7094d759dc2608d7bf06a9e02c3825dd8b64769909f61b1cf214f8716271fe"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "03 - Lecture II.md",
+      "sha256": "f1a55ce854a3e1cbca026b9c2e5b01a0a1c4f8fa23fa94f08d41667a018938f2"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "04 - Lecture III.md",
+      "sha256": "4aa7729b6035c6831d2b7207b077049c830f3525d88cb431b5e46d43e3523bed"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "05 - Lecture IV.md",
+      "sha256": "53922223aa0c6b00c474f74ed494d5fb7d6a99ddc05fc880ce02209946fe12fc"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "06 - Lecture V.md",
+      "sha256": "b4a98092cce313f5f75fda32647d201601ef739eca7aa75859a1ed6fb6e5600b"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "07 - Lecture VI.md",
+      "sha256": "6842fdd8d58c6a2c70d8070f789177487b735df6c5b269a98540cde71b6adbf2"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "08 - Lecture VII.md",
+      "sha256": "ecc1a6a73337c310fad6d0a050c24ca810e017547e66442d117c2b2174ef05a8"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "09 - Lecture VIII.md",
+      "sha256": "4f10848d58400e034336ba523ba5e8ca97d3702bf73de160a76437ffedcb7200"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "10 - Lecture IX.md",
+      "sha256": "b07c6be34e6244ed9f3f7f20d258903d0340c8b344f1e1ceaa80aa893080dd12"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "11 - Lecture X.md",
+      "sha256": "64b074ffbc9e583c6fc2c7d72677f41c927355bfffe93daae2dc116230f5757e"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "12 - Lecture XI.md",
+      "sha256": "00785ded49e97ee2c69517a987d8d8d57302a4e4de02b0a5d871c4cb8019d30c"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "13 - Lecture XII.md",
+      "sha256": "8b8b127455feead361cfaf2db7ce88b8c3f3deea4733ea3ee0f09a31eee33fbf"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "14 - Lecture XIII.md",
+      "sha256": "5768ce87fc89d02101af7c288d8d619af3fc3131196bca62346ffbd1abdd7156"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "15 - Lecture XIV.md",
+      "sha256": "cbee62aba9568d802f0077ebc3e21b7714eb5a9de3325b3c01cbbcedc7c0d751"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "16 - Lecture XV.md",
+      "sha256": "4f9fd67ed78f29272e2b6f2bc5b8e0acb388a8e39bbb16816bbdd74d55583591"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "17 - Lecture XVI.md",
+      "sha256": "905c73d3e630670ba4e19e042fc6a7525266baba14dbc81c16eaee7852d41a09"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "18 - Lecture XVII.md",
+      "sha256": "60f6a10e2b50a71600fd7cc908564a891ce28690f291c75808272e3d931e0a00"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "19 - Lecture XVIII.md",
+      "sha256": "77b803b75f97abdff053c9e02274b0ea4ed98fe805d07031d5ea11c55f7d87ec"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "20 - Lecture XIX.md",
+      "sha256": "3325328c9500ed41c6f3e52915d993ca1d2583437164311b15e31c3b95e5aca3"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "21 - Lecture XX.md",
+      "sha256": "d7a99ab861d6ccc0487dcd79264dbca3611656f4e1b8147d1993cc24fd519b72"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "22 - Lecture XXI.md",
+      "sha256": "016cb5961484d161cb0b3527e5c84d80d07952a7ef3ab342c3cedcf2f08f9b73"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "23 - Lecture XXII.md",
+      "sha256": "2cc7dab8b694b00dc4c12e192412b487dccd82842b97c831049c3e4ad6211690"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "24 - Lecture XXIII.md",
+      "sha256": "3bccbd603a7b090b1bd4e3e5070f8750189e978b92875c9af468c18e212430c0"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "25 - Lecture XXIV.md",
+      "sha256": "c2f36b46b41088c392ab774be345f2bd220525e317cd463ba82e38a3361882b6"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "26 - Lecture XXV.md",
+      "sha256": "501d33a83918bb2cacd038a36a799f1e0beb04c91d4df4fee6b2633f50ac3bc9"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "27 - Lecture XXVI.md",
+      "sha256": "3655a4b962d4932b5d27252d64daddb0d43ff0117a0d2561703a252604e354d8"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "28 - Lecture XXVII.md",
+      "sha256": "a77ddb325f14c03806ba758a963d15694177c1f569af8078a79525a5730b0336"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "29 - Lecture XXVIII.md",
+      "sha256": "c44afc4339ac167376cdc078ef7741fe28a9db5efc67a66c491b4009ab32ec9a"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "30 - Lecture XXIX.md",
+      "sha256": "ba999e4263c949ea80d088b360c7088d292b834c7f964b6afe846edcb387261f"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "31 - Lecture XXX.md",
+      "sha256": "018dc4e103b390d67ccc48e649224a10c91b10df98755d1c22ecf1e7ef349087"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "32 - Lecture XXXI.md",
+      "sha256": "ec6f5f612365642e27cbf9450a95758cdceb2c31b2aefcef42cbb2d5a31af4ac"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "33 - Notes.md",
+      "sha256": "d270a0465fa27fc1d6c805baa6099c0db4225429b6fefb546eebac011870ead5"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Derived segment matched against the combined Markdown after removing its navigation preamble and resolving parent links.",
+      "format": "Split Markdown",
+      "filename": "34 - Index.md",
+      "sha256": "05ab6298de34977d4fea6d24bec32a20512eb9c0913367e14dab04bc98c66ca6"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "EPUB",
+      "filename": "Wittgenstein’s Lectures on the Foundations of Mathematics, Cambridge 1939 (Ludwig Wittgenstein).epub",
+      "sha256": "75a21b3a4e0397649e3588ed0ea485abbc6be70f7b8eb1d9959148fb962a26a5"
+    },
+    {
+      "source_id": "LM",
+      "work": "Cambridge 1939",
+      "edition_or_witness": "Cora Diamond, ed., *Wittgenstein’s Lectures on the Foundations of Mathematics, Cambridge 1939*, Chicago 1989 edition. Lecture number followed by one-based lines of the complete Markdown text, including blanks and headings. Every lecture from I through XXXI was read alongside its notes, with cross-lecture returns and named objections pursued separately. The editor combines witnesses and inserts diagrams. The meeting of a challenge and a reply can be recovered more reliably than the exact order or the spoken words.",
+      "format": "Working Markdown",
+      "filename": "Wittgenstein’s Lectures on the Foundations of Mathematics, Cambridge 1939.md",
+      "sha256": "8a87e05b1b45d6998aed9bae81bafd89d05ac2ac3e08c9babde4f134c11a407b"
+    },
+    {
+      "source_id": "NB",
+      "work": "Notebooks 1914–1916",
+      "edition_or_witness": "*Notebooks 1914–1916*, second edition 1979, edited by von Wright and Anscombe, English translation by Anscombe. Diary dates and letter dates belong to separate documents. The four appendices received distinct dispositions below. The early picture and the laboratory of its formation are related to the subsequent *Tractatus*. The publication decision belongs to a letter. No setting in wartime has been invented.",
+      "format": "Working Markdown",
+      "filename": "01 - Notebooks 1914–1916.md",
+      "sha256": "f380c70fe5179bd7e20df914163402085f4ee7eaced3ad4bff363d0cd30cb002"
+    },
+    {
+      "source_id": "O",
+      "work": "On Certainty",
+      "edition_or_witness": "*On Certainty*, edited by Anscombe and von Wright, translated by Denis Paul and Anscombe. The 1969 standalone printing and later corrected Blackwell text supply the section cross-checks. The terminal remarks concern particular practices that can alter in the very course of pursuing a doubt. Disagreement about criteria and an ordinary local correction are both possible. This file is the later text including corrections.",
+      "format": "Working Markdown",
+      "filename": "15 - On Certainty.md",
+      "sha256": "30701eda5399fa0691550f934fc30ac14d8c5259a52e5bc964b9058bf2e8f353"
+    },
+    {
+      "source_id": "OC",
+      "work": "On Certainty",
+      "edition_or_witness": "*On Certainty*, edited by Anscombe and von Wright, translated by Denis Paul and Anscombe. The 1969 standalone printing and later corrected Blackwell text supply the section cross-checks. The terminal remarks concern particular practices that can alter in the very course of pursuing a doubt. Disagreement about criteria and an ordinary local correction are both possible. This file is the standalone 1969 edition.",
+      "format": "Working Markdown",
+      "filename": "On Certainty (Ludwig Wittgenstein).md",
+      "sha256": "524181ca022e9bb374a31d98fef009853043c37a5841c50ef3684b36daa3f0e2"
+    },
+    {
+      "source_id": "OC",
+      "work": "On Certainty",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "On Certainty (Ludwig Wittgenstein).pdf",
+      "sha256": "32eeea2067935948b7a633011b4fb11d10fd0818303399d3a81312c0d330e24a"
+    },
+    {
+      "source_id": "OC",
+      "work": "On Certainty",
+      "edition_or_witness": "Conversion log, not a source work.",
+      "format": "JSON",
+      "filename": "On Certainty (Ludwig Wittgenstein).repair.json",
+      "sha256": "5295f2b5c0a585b308ea1d3c20c53a6f4240b013e889d6708a8e011d8718e50e"
+    },
+    {
+      "source_id": "P",
+      "work": "Investigations",
+      "edition_or_witness": "Ludwig Wittgenstein, *Philosophische Untersuchungen / Philosophical Investigations*, fourth edition (2009), G. E. M. Anscombe, P. M. S. Hacker and Joachim Schulte, alongside the earlier Blackwell second edition (1958), translated by Anscombe. The en face text controls numbered selections. The German and the earlier rendering check numbering, retained emphases and false joins. The interlocutor’s claim about animals at §25 is a challenge to examine. The qualification in §43 survives the reduction to a short turn. This file is the earlier second edition.",
+      "format": "Working Markdown",
+      "filename": "10 - Philosophical Investigations.md",
+      "sha256": "6f0a3434a400dd70477e6e084143e80fc63e0fc918a9d93ad1b4b13b865ec290"
+    },
+    {
+      "source_id": "PG",
+      "work": "Philosophical Grammar",
+      "edition_or_witness": "*Philosophical Grammar*, edited by Rush Rhees, translated by Anthony Kenny, Blackwell 1974. Part I, Part II and the editorial treatment of revisions have separate purposes here. The available portions of TS 213 are mediated by a particular arrangement. A missing complete independent witness to *The Big Typescript* remains a gap.",
+      "format": "Working Markdown",
+      "filename": "03 - Philosophical Grammar.md",
+      "sha256": "7a044dc21b171f5914b1a46f3fdf02c88aa4dc7b02a3a05ae50d49df2668830a"
+    },
+    {
+      "source_id": "PI",
+      "work": "Investigations",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Philosophical Investigations (en face German-English edition) (Ludwig Wittgenstein) .pdf",
+      "sha256": "309ea96285e0e51fc7d6f69f960dc85b8ec22389d39808665b09e74eb36f2210"
+    },
+    {
+      "source_id": "PI",
+      "work": "Investigations",
+      "edition_or_witness": "Ludwig Wittgenstein, *Philosophische Untersuchungen / Philosophical Investigations*, fourth edition (2009), G. E. M. Anscombe, P. M. S. Hacker and Joachim Schulte, alongside the earlier Blackwell second edition (1958), translated by Anscombe. The en face text controls numbered selections. The German and the earlier rendering check numbering, retained emphases and false joins. The interlocutor’s claim about animals at §25 is a challenge to examine. The qualification in §43 survives the reduction to a short turn.",
+      "format": "Working Markdown",
+      "filename": "Philosophical-Investigations-en-face-German-English-edition-Ludwig-Wittgenstein.md",
+      "sha256": "0ad554a8429229fcadfabccf2936ec06e6c68267cecb8b3943e1eb235a67903d"
+    },
+    {
+      "source_id": "PR",
+      "work": "Philosophical Remarks",
+      "edition_or_witness": "*Philosophical Remarks*, edited by Rush Rhees, English translation by Raymond Hargreaves and Roger White, Blackwell 1975. The 1930 reconsideration bears on clarification by changing representations. The self-questioning foreword also belongs in the comparison with the foreword sketch in the cultural notes. Neither warrants projecting this transition unchanged into later work.",
+      "format": "Working Markdown",
+      "filename": "02 - Philosophical Remarks.md",
+      "sha256": "f11987aefb9767a3f5e3517a63fc5d1c73d40b926ac5270c3154d93ed3646e71"
+    },
+    {
+      "source_id": "Q",
+      "work": "Looking Before Explaining",
+      "edition_or_witness": "The earlier lecture sheet, file Q, is an editorial selection of 55 PI and 26 PPF remarks. All 81 selections and their framing were inspected as supplied. They helped identify windows to check against the longer text. The inventory keeps a separate digest because its cuts materially affect meaning.",
+      "format": "Working Markdown",
+      "filename": "Wittgenstein_Quotes_for_Lecture_098.md",
+      "sha256": "106c84a172b14c437bb19b8684d334599646c98016ced82320caa0c36abc5052"
+    },
+    {
+      "source_id": "R",
+      "work": "Psychology I",
+      "edition_or_witness": "*Remarks on the Philosophy of Psychology*, vol. I, Blackwell 1980, edited by G. E. M. Anscombe and G. H. von Wright, translated by Anscombe. The standalone copy and collected text represent the same volume. The example of a drug interrupts a false alternative even when the case in front of a reader is easier to judge. The words of the objection at §478 belong to the discussion of belief. The same number in vol. II concerns aspect blindness.",
+      "format": "Working Markdown",
+      "filename": "11 - Remarks on the Philosophy of Psychology I.md",
+      "sha256": "7bcd4e4ee7d129ab009fd50194d93d42b9043c822692b967ad0111b68d4609c8"
+    },
+    {
+      "source_id": "R2",
+      "work": "Psychology II",
+      "edition_or_witness": "*Remarks on the Philosophy of Psychology*, vol. II, Blackwell 1980, edited by G. H. von Wright and Heikki Nyman, translated by C. G. Luckhardt and M. A. E. Aue. Distinctions checked across conditional predictions, the silent inventor, rival first lessons, the builders and the closing reflections. When the setting of the builders is restored, the simple comparison survives with a narrower reach.",
+      "format": "Working Markdown",
+      "filename": "12 - Remarks on the Philosophy of Psychology II.md",
+      "sha256": "a156015965f8f51be5e65bdc3c1a42ac59f3d970c5559649c763ec548cf4aa6e"
+    },
+    {
+      "source_id": "RF",
+      "work": "Foundations of Mathematics",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Remarks on the Foundation of Mathematics (Ludwig Wittgenstein) .pdf",
+      "sha256": "fc18f30390bf5135ef9afc996623373edf473c5e0326930bce7100bc5186ab24"
+    },
+    {
+      "source_id": "RF",
+      "work": "Foundations of Mathematics",
+      "edition_or_witness": "*Remarks on the Foundations of Mathematics*, third revised edition 1978, edited by von Wright, Rush Rhees and Anscombe, translated by Anscombe. Standalone and collected files checked by part and numbered remark. Counting and an internal connection, proof and a prediction, the physical and representational machine, and the liberty to choose a game and necessity in its use require separate examples. The lecture parallels have a different medium.",
+      "format": "Working Markdown",
+      "filename": "Remarks-on-the-Foundation-of-Mathematics-Ludwig-Wittgenstein.md",
+      "sha256": "b69000a0ee4da58173eaba6bf44d9ff7fa00ab799bf8a692461e592b5b568c0f"
+    },
+    {
+      "source_id": "RP",
+      "work": "Psychology I",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Remarks on the Philosophy of Psychology (Ludwig Wittgenstein) .pdf",
+      "sha256": "bdea4421aad3b2896254404dc47c5982cff1320d6562c683e2c94b0b6a735952"
+    },
+    {
+      "source_id": "RP",
+      "work": "Psychology I",
+      "edition_or_witness": "*Remarks on the Philosophy of Psychology*, vol. I, Blackwell 1980, edited by G. E. M. Anscombe and G. H. von Wright, translated by Anscombe. The standalone copy and collected text represent the same volume. The example of a drug interrupts a false alternative even when the case in front of a reader is easier to judge. The words of the objection at §478 belong to the discussion of belief. The same number in vol. II concerns aspect blindness.",
+      "format": "Working Markdown",
+      "filename": "Remarks-on-the-Philosophy-of-Psychology-Ludwig-Wittgenstein.md",
+      "sha256": "122c55d01b3f6b13f460d3ecda7e1befa2a540082d9c52f150c9637b3031ba70"
+    },
+    {
+      "source_id": "T",
+      "work": "Tractatus",
+      "edition_or_witness": "Edition container. Matched and hashed for traceability. Scope of visual checks appears separately.",
+      "format": "PDF",
+      "filename": "Tractatus Logico-Philosophicus (Ludwig Wittgenstein).pdf",
+      "sha256": "fbb782867bab5f85320cda5941124dd49d152dadbb042742b5da280a7f648d04"
+    },
+    {
+      "source_id": "T",
+      "work": "Tractatus",
+      "edition_or_witness": "*Tractatus Logico-Philosophicus*, supplied Project Gutenberg eBook 5740, English text, preface dated 1918. Translator credit could not be established from the supplied working text. Numbered propositions identify the comparison, the early ambition later reconsidered in PI §114, and the limit claimed at the close. Selection addresses antecedents and changes of mind.",
+      "format": "Working Markdown",
+      "filename": "Tractatus-Logico-Philosophicus-Ludwig-Wittgenstein.md",
+      "sha256": "7182b317c2fcb6631756347ea711d3838bc1d3581653b63bb410981131d953ea"
+    },
+    {
+      "source_id": "V",
+      "work": "Culture and Value",
+      "edition_or_witness": "*Culture and Value*. The 1980 bilingual edition by G. H. von Wright with Heikki Nyman and Peter Winch’s translation is compared with the 1998 Blackwell translation, text revised by Alois Pichler. Unmarked page references followed by a revised parallel use the earlier pagination. Manuscript numbers and dates use the revision. The author’s rough and conflicting cultural judgments stay dated. The two prefaces and the image of a ladder require comparison with *Philosophical Remarks* and *Tractatus*. This file is the 1998 revision.",
+      "format": "Working Markdown",
+      "filename": "08 - Culture and Value.md",
+      "sha256": "35ce898ab4e9503462454cb82948282efe4733cc5129408ae4fd5a83040d5045"
+    },
+    {
+      "source_id": "W1",
+      "work": "Last Writings I",
+      "edition_or_witness": "*Last Writings on the Philosophy of Psychology*, vol. I, Blackwell 1982, preliminary studies for Part II of the *Investigations*, edited by von Wright and Nyman, translated by Luckhardt and Aue. The distinctive pressure on training, checked expertise and the fragment of a game survives comparison with the later selection. Doctrinal independence is not assumed.",
+      "format": "Working Markdown",
+      "filename": "13 - Last Writings on the Philosophy of Psychology I.md",
+      "sha256": "7ec220d6572176061b565a86142338cd3f85142b5d9c9e3b92f4783ce47d3940"
+    },
+    {
+      "source_id": "W2",
+      "work": "Last Writings II",
+      "edition_or_witness": "*Last Writings on the Philosophy of Psychology*, vol. II, *The Inner and the Outer 1949–1951*, Blackwell 1992, same editors and translators. Manuscript numbers and printed pages distinguish the successive trials. The imagined instrument at the end has several quite different proposed functions. The movement between them qualifies a simple demand for outward checks.",
+      "format": "Working Markdown",
+      "filename": "14 - Last Writings on the Philosophy of Psychology II.md",
+      "sha256": "2d91c0fa05a11940a048ae4780810220481eb02e53d6545dfa8c719e6cfe30d0"
+    },
+    {
+      "source_id": "Z",
+      "work": "Zettel",
+      "edition_or_witness": "*Zettel*, second edition 1981, edited by Anscombe and von Wright, translated by Anscombe. These slips can approach the same questions by another route. The declarative voice of an individual note carries no assurance of chronology or finality. The comparison with music and the thought experiment about marks need their respective endings.",
+      "format": "Working Markdown",
+      "filename": "09 - Zettel.md",
+      "sha256": "85a2b6e27176b2fa3fac117db31498e29e5d7fcab41b2ab796e26a516cf66175"
+    }
+  ]
+}

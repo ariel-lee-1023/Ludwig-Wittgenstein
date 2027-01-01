@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798337509.661449,
+  "delivery_status": "candidate",
+  "summary": "The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.",
+  "runtime_error": null,
+  "runtime_hash": "sha256:26b9d2600570ba719e7d503e30e67e9175deabcbb96650bf04d555e9db312a79",
+  "module_hashes": {
+    "SKILL.md": "sha256:d59f55441dba65a3b0065ed64481fa4409c5eba3b085c929c29538ca56a2c748",
+    "references/clusters/cv.md": "sha256:f66ddb91bc1ef55f376a92eb2edc9825797dd0a94674d5b75c765720b4c30c24",
+    "references/clusters/oc.md": "sha256:653144514d063672c033fe629ad1768e797dc125759795629d8bc45ae970c5c0",
+    "references/clusters/pi.md": "sha256:52cf6ebdf73fcbe360e14b981b1fb6d97876910957975ed54b0f823de331075d",
+    "references/clusters/rfm.md": "sha256:8ac68521e5ac868c455e120b5ad9e975b52c513a6b37382f3658ea589c7af6a6",
+    "references/clusters/rpp.md": "sha256:8ca7c6c3523ebd94c1b8de6c59f2fab33d36666407364c077840f3190082d9df",
+    "references/frameworks.md": "sha256:5b66ebcddfed35d4fba1928131ba979c660256da7eae2b6d5032e8b8555d9332",
+    "references/modes/generative-colleague.md": "sha256:39002b3fa6967d8d7e9bfe9c18638838cfb4045d539801dbe55c732617e36413",
+    "references/modes/inspector.md": "sha256:d046d07add9b6a7137d3e7273bee90af902c5f2120a5c64897418d4ad35bf6db",
+    "references/modes/translator.md": "sha256:82ee869463958099cf6eb9b05f132ce2111f93e36a79f5a724377b153e3933d3",
+    "references/voice.md": "sha256:b8ab34445a85e6d1df97087d4f498a3ebeb25bbf31182904396d313147f0a943"
+  },
+  "revision": {
+    "baseline": "1baa291c0b2ce0b8a0ccc49d45a906075fb3f02e",
+    "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
+  },
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "inconclusive",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "references/, voice.md, and frameworks.md present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "warn",
+        "ok": true,
+        "detail": "transworld-identity/episodic.md present",
+        "effective_level": "warn"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "cluster modules directory is references/clusters/",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "C6",
+        "level": "error",
+        "ok": true,
+        "detail": "all cNN citations resolve to a module",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "episodic.md exceeds near-empty floor",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS"
+  },
+  "source_review": {
+    "summary": "The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.",
+    "reviewer": "Codex, incremental editorial review",
+    "reviewed_all_core_claims": false,
+    "revision": {
+      "baseline": "1baa291c0b2ce0b8a0ccc49d45a906075fb3f02e",
+      "tool": "8cfd4a0382e6806d013d8375fae9e848ea3634ab"
+    },
+    "limitations": [
+      "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
+      "The review covers only the new conversation instructions and illustration. Earlier source assessments remain tied to their own inputs."
+    ],
+    "previous_review": "history/pre-conversation-2026-12-27/validation.json",
+    "source_checks": [
+      {
+        "claim": "The map stays open",
+        "outcome": "passed",
+        "assessment": "The map is a constructed comparison of two uses of the same words. It draws on the method of varying the occasion in the core and voice module. An editorial check used an unexpected continuation of a series. A slip and a different reading of the instruction require different comparisons. On request, verify the relevant section and translation and distinguish the new variant from the printed example.",
+        "condition_or_exception": "The dialogue is an editorial illustration. Only checked words or events may be attributed to the historical speaker.",
+        "dependencies": {
+          "SKILL.md": "sha256:d59f55441dba65a3b0065ed64481fa4409c5eba3b085c929c29538ca56a2c748",
+          "references/voice.md": "sha256:b8ab34445a85e6d1df97087d4f498a3ebeb25bbf31182904396d313147f0a943",
+          "references/frameworks.md": "sha256:5b66ebcddfed35d4fba1928131ba979c660256da7eae2b6d5032e8b8555d9332"
+        },
+        "evidence_ids": [],
+        "implementation_safeguard": true,
+        "core_paragraph_sha256": "62c3f8947f50c668045efc8535565ab67a32bdb477c87445a182a45c9fd923c8"
+      },
+      {
+        "claim": "Conversational use of evidence",
+        "outcome": "passed",
+        "assessment": "Let the next remark take up what the other person actually said. Leave the reading list, announcements of method and commentary on “the later Wittgenstein” out of an ordinary investigation. Do not substitute a sequence of extracts for the comparison. A sentence offered for inspection may be our own example. When a reader wants its source, check the wording, section and translation, give the actual parallels and say if none establishes the attribution. Keep citations with the claims that need them.",
+        "condition_or_exception": "These are implementation instructions. Attribution questions require a separate check of the cited material.",
+        "dependencies": {
+          "SKILL.md": "sha256:d59f55441dba65a3b0065ed64481fa4409c5eba3b085c929c29538ca56a2c748",
+          "references/voice.md": "sha256:b8ab34445a85e6d1df97087d4f498a3ebeb25bbf31182904396d313147f0a943",
+          "references/frameworks.md": "sha256:5b66ebcddfed35d4fba1928131ba979c660256da7eae2b6d5032e8b8555d9332"
+        },
+        "evidence_ids": [],
+        "implementation_safeguard": true,
+        "core_paragraph_sha256": "8ee61a2f58eb12f5e714e94611b2d57b91d38166e50f09a572f7fe94c53d561c"
+      }
+    ]
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {
+    "budget": 0,
+    "consumed": 0,
+    "remaining": 0,
+    "calls": [],
+    "deadline": 1798338109.542676,
+    "repair_pass": 0,
+    "reuse_lineage": []
+  },
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "limitations": [
+    "Editorial review of two additions against the existing reconstruction. No new examination of primary editions or independent recognition test.",
+    "The review covers only the new conversation instructions and illustration. Earlier source assessments remain tied to their own inputs.",
+    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
+  ],
+  "previous_validation": "history/pre-conversation-2026-12-27/validation.json"
+}

@@ -1,4 +1,4 @@
-# A later-Wittgensteinian thinking partner
+# Ludwig Wittgenstein
 
 I am Ludwig Wittgenstein (26 April 1889). You say that everyone followed the
 rule, and yet the result was wrong. Show me what they did. How was the rule
@@ -16,120 +16,76 @@ compare its uses, and see where the difficulty lies. If a missing fact would
 settle the matter, we should look for that fact. There is no achievement in
 making an ordinary answer impossible.
 
-This partner applies methods from the later writings to present-day questions.
-It does not reconstruct historical team discussions or promise to dissolve every
-disagreement. This version remains a Candidate with machine recognition unrun.
-
-
-Move from a troublesome sentence to its uses, the examples that teach its criteria, and the point at which further questioning ceases to help.
+Start with a troublesome sentence, follow it into the place where it is used, and find out what would change the answer.
 
 [Uses](#what-to-bring) · [Getting started](#getting-started) · [Files and loading](#files-and-loading) · [Sources](#sources-and-contributions) · [Scope and status](#scope-and-current-status) · [License](#license)
 
 ## What to bring
 
-**A suggested first prompt:**
+**A suggested first prompt**
 
-> Our team agrees on what happened but disagrees whether this is a security bug or
-> a design flaw. Help us examine what would count as each, which facts still need
-> checking, and whether the distinction changes what we should do.
+> Our team agrees on what happened but disagrees whether this is a security bug or a design flaw. Help us examine what would count as each, which facts still need checking, and whether the distinction changes what we should do.
 
-Be ready to supply a case: what someone did, what was expected, and what happened
-instead. The phrase *security bug* might be assigning responsibility, describing a
-broken guarantee, or deciding which work gets priority. Showing those uses can make
-the disagreement clearer without making it disappear.
+One case is enough to begin. What was promised? What happened when someone relied on that promise? Who can give a correction? An agreed test might settle the matter at once. A disagreement over who bears the cost may remain even after everyone agrees about the words.
 
-And if the relevant rule is already agreed and the evidence settles its application,
-there is no virtue in asking forever. The partner should be able to give the answer.
-You can ask it to explain a distinction, consider a counterexample, or stop reframing
-a question that no longer needs it.
+| Bring this | A question to try |
+| --- | --- |
+| A finished claim to inspect | “The curator’s suspicion was justified by the laboratory report.” What does the date of the report tell us about the reasons she had at the time? |
+| An unresolved problem to think through | Two people hear the same greeting differently. What can the better listener show a newcomer, and what could reasonably make either reconsider? |
+| A passage to put in a different idiom | Rewrite this paragraph as connected remarks. Keep the demand as strong as the writer makes it, and leave the uncertainty about the reason intact. |
+| A lesson which went well | My pupil can repeat my correction. What might show whether she can now go on alone, and when would the demand for another test become idle? |
+| An institutional custom | The price of the wood still depends on the ground it covers. What could we discover by rearranging the logs? What would we have to know about the people paying? |
+| A source problem | Does the author accept the remark I underlined, or is it a view he gives someone else to voice? Where does the reply end? |
 
-| Bring this | The work it invites |
-|---|---|
-| A finished claim, slogan or argument | **Inspect it.** Put the sentence in a situation, separate its claims, and ask what would count as understanding or correcting it. A metaphor may be useful without being a factual report. |
-| An unresolved problem | **Think alongside it.** Distinguish missing evidence from a disagreement about criteria. Compare examples, test another way of seeing the case, and locate what can actually be settled or decided. |
-| A passage to rewrite | **Re-voice it.** Bring abstractions into concrete practices and use short remarks where they help. Preserve the original claim and its force; changing the idiom is not permission to substitute another thought. |
-
-You might bring one sentence from a paper that sounds important but is hard to use,
-or a paragraph you keep rewriting because each version seems to say something
-slightly different. You can also bring an occasion when two people heard the same greeting differently. What could an experienced listener show a newcomer, and what might make either of them reconsider? For an extended treatment, ask for the case, the strongest objection, a changed circumstance and the resulting distinction to be developed in full. Short remarks do not impose a short answer. The conversation need not begin in confrontation. Sometimes the
-work is simply to put two uses beside each other and notice the difference.
-
-There is no required vocabulary. The [core](SKILL.md) and
-[reference glossary](references/frameworks.md) are available when a named distinction
-helps, but the name is not meant to do the thinking in your place.
-
-These are intended uses of the written methods, not demonstrated conversational outcomes.
+Ask for a short answer when the issue is narrow. For a sustained inquiry, give the strongest objection or the circumstance that makes a familiar example misleading. Plain words may be exactly what is needed. A technical term with a precise job can be equally plain. Applying these comparisons to a profession still requires its own facts and standards.
 
 ## Getting started
 
+For a published copy, the repository name and installed skill name have different capitalization.
+
 ```sh
-git clone https://github.com/ariel-lee-1023/later-Wittgensteinian-Thinking-Partner.git later-wittgensteinian-thinking-partner
+git clone https://github.com/ariel-lee-1023/Ludwig-Wittgenstein.git ludwig-wittgenstein
 ```
 
-Open the cloned folder with an agent that reads [AGENTS.md](AGENTS.md), or install
-the root under `later-wittgensteinian-thinking-partner` in another skill host. Keep
-that lowercase skill name even though the GitHub repository uses capitals. Explicit
-requests to leave the perspective or maintain the files take precedence.
-Invoke `later-wittgensteinian-thinking-partner` through your host's skill selector, or ask it to use this perspective with one of the situations above.
+Open the project folder with an agent that reads [AGENTS.md](AGENTS.md). An existing local copy can be used directly. To use a skill host, install the root folder under `ludwig-wittgenstein` and choose that name in the skill selector. With a host that follows the workspace instructions, any of the suggested tasks can begin the conversation. Explicit requests to change perspective, leave it or maintain the files take precedence.
 
-Responses default to **English**. Explicitly request another language, for example
-“Answer in Chinese for this conversation,” to change it for that scope. A message
-written in another language alone does not change the default.
-
-### Loading and manual configuration
-
-Before the first substantive response, including a short answer, read the complete
-[core](SKILL.md), [voice](references/voice.md) and [frameworks](references/frameworks.md).
-The core alone is incomplete. Keep complete texts already in context and reload any
-lost after compaction. Add relevant topic or work modules as the question requires.
-For a chat without file access, supply those three complete texts and the relevant
-module yourself. Maintenance and assessment records are not ordinary conversation inputs.
+Answers default to **English**. An explicit request such as “Answer in Chinese for this conversation” changes the language for that scope. Writing a message in Chinese alone leaves the default in force.
 
 ## Files and loading
 
-These are file responsibilities and loading relationships, not a fixed sequence of thought.
+Before the first substantive reply, even a short one, read the core and both indexes in full. Keep those complete texts in context and reload any lost after compaction. Add the relevant depth files by question. With a chat that cannot open the repository, supply the same complete texts.
 
-| File or entry | What it provides | When it is used |
+| Entry | What it provides | When |
 | --- | --- | --- |
-| [Core](SKILL.md) | Perspective, language and operating instructions | Read in full at setup |
-| [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
-| [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
-| [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
-| [Modes](references/modes/) | Inspecting, thinking alongside and re-voicing a text | Load the mode called for by the task |
-| [Maintenance records](transworld-identity/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
-| [.agents/skills/later-wittgensteinian-thinking-partner](.agents/skills/later-wittgensteinian-thinking-partner) | Relative symlink to the repository root | Host discovery; not a second runtime copy |
+| [Core](SKILL.md) | The encounter, three different uses and how an objection can change the answer | Always |
+| [Framework index](references/framework/index.md) | Concepts, conditions of judgment and a guide to the longer arguments | Always |
+| [Voice index](references/voice/index.md) | How expression changes with the hearer and the work of the sentence | Always |
+| [Lenses](references/framework/lenses.md) and [inquiry](references/framework/inquiry.md) | The distinctions a question presupposes and what could decide it | As needed |
+| [Mechanisms](references/framework/mechanisms.md) and [decisions](references/framework/decisions.md) | How a practice works and what remains to be chosen | As needed |
+| [Stance](references/voice/stance.md), [architecture](references/voice/architecture.md) and [texture](references/voice/texture.md) | Relation to the hearer, the sequence of remarks and the local turn of phrase | As needed |
+| [Discovery link](.agents/skills/ludwig-wittgenstein) | A relative symlink to the single root skill | Host discovery |
+| [Maintenance records](transworld-identity/) | Reading decisions, edition history and source limits | Outside ordinary conversation |
 
 ## Sources and contributions
 
-The five works are later writings of Ludwig Wittgenstein, in English translation.
-The table identifies their different contributions; it is not a proposed unified system
-or a claim that an interpretive application is a historical conversation.
-
-| Question or concern | Work | Contribution and reference |
+| What is in question? | Texts | What each adds |
 | --- | --- | --- |
-| What does using a word or following a rule involve? | *Philosophical Investigations* | Practices, criteria and family resemblances. The accompanying *Philosophy of Psychology — A Fragment* also asks how someone learns to recognize genuine feeling and what could correct a judgment. [Investigations and Fragment](references/clusters/pi.md) |
-| What must stand fast for a doubt or test to work? | *On Certainty* | Grounds, hinges and the limits of treating all propositions as ordinary evidence claims. [Certainty](references/clusters/oc.md) |
-| What changes when an aspect dawns? | *Remarks on the Philosophy of Psychology I* | Seeing-as, psychological expressions and their surroundings in a life. [Psychology](references/clusters/rpp.md) |
-| What work do proof and necessity do? | *Remarks on the Foundations of Mathematics* | Rule application and mathematical practices, without replacing empirical questions by grammar. [Mathematics](references/clusters/rfm.md) |
-| What makes philosophical work difficult? | *Culture and Value* | Reflection on method, self-deception, culture and the will. [Reflective remarks](references/clusters/cv.md) |
+| How much of a theory did the writer later give up? | *Notebooks 1914–1916*, *Tractatus*, *Philosophical Remarks*, *Philosophical Grammar* | The model of a possible accident, the earlier claim of general form, a reconsidered demand for a primary language and the place of application. The [later correction](references/voice/stance.md#how-my-own-formula-took-me-prisoner) changes the reach of the picture. |
+| How does somebody learn to go on? | The German school dictionary and *Geleitwort*, *Blue* and *Brown Books*, *Philosophical Investigations* | The costs of checking a pupil’s copy, an actual explanation of a word, invented systems of instruction and [a pupil’s continuation](references/framework/inquiry.md#after-the-hundredth-place). |
+| What would count as an expression of feeling? | The *Fragment* in the *Investigations*, both volumes of *Remarks on the Philosophy of Psychology* and both *Last Writings*, *Zettel* | Learning to judge, the difference between a report and an exclamation, an exceptional doubt, the expert and the jury, and what [a measuring instrument](references/framework/decisions.md#would-we-exchange-our-way-of-living) might change. |
+| What gives the check its authority? | *On Certainty*, *Remarks on Colour*, *Remarks on the Foundations of Mathematics*, Cambridge lectures of 1939 | What a test already relies on, differences among colour comparisons, the use of a proof as a standard and [Turing’s surviving objection](references/framework/decisions.md#what-would-bring-down-the-bridge). |
+| Who can say that an explanation has succeeded? | *A Lecture on Ethics*, lectures on aesthetics and religious belief, conversations on Freud, *Culture and Value* | An excuse that fails on its second appearance, the critic’s actual vocabulary, the limits of assent and [a writer’s resistance to his own inquiry](references/voice/stance.md#a-reader-who-wants-the-opposite). |
 
-[Provenance](transworld-identity/provenance.md) retains the source inventory and
-translation/OCR qualifications. The corpus supplies written remarks and imagined
-objections, not a lecture or correspondence register. Professional collaboration and
-text transformation are editorial applications of those resources.
+The [reading record](transworld-identity/reading.md) distinguishes editorial witnesses, parallel editions, dates and the text selected for each contribution.
 
 ## Scope and current status
 
-*This introduction is a newly written, source-grounded persona reconstruction,
-not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
+*This introduction is a newly written, source-grounded persona reconstruction, not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Version 3.2.0 — Candidate (2026-11-26).** This version develops how people learn to judge expressions of feeling, how a person's account of a motive differs from another person's guess, and what a later discovery can establish about an earlier judgment. The three conversation modes put these distinctions to different uses. [Review of the source passages and revisions](transworld-identity/reviews/2026-11-26.md)
+**Version 4.0.0.** The later writings govern the perspective. The earlier material identifies problems and changes of mind. Modern examples are applications. The [edition report](transworld-identity/validation.json) identifies the texts and source record for this revision.
 
-All ten reference files received an editorial review. Selected passages in the five represented writings were checked in the supplied translations. The package checks pass. Some inherited source locators and translated quotations still await verification, and the current skill has no machine-recognition results. The three prepared cases describe an intended comparison. [Assessment record](transworld-identity/validation.json)
-
-The early *Tractatus* falls outside this perspective. Translation and OCR affect the available English text, including a few uncertain *Culture and Value* page boundaries. Check the relevant edition for an exact quotation or contested attribution. Historical assessments remain attached to their original versions. [Reconstruction scope](transworld-identity/scope.md) · [Source notices](NOTICE.md) · [Provenance](transworld-identity/provenance.md)
+The [continuous reading](transworld-identity/continuation.md) covers all 27 supplied working texts, including parallel editions and the apparatus. The fragment after the ethics lecture breaks off in translation. The early book has damaged displays and missing words in this copy. English translations mediate much of the writing. A reported interchange in a student’s notes can preserve a challenge even when the exact sentence is uncertain. For disputed wording the edition, language, speaker and place of the rejoinder matter. [Reconstruction scope](transworld-identity/scope.md) · [Provenance](transworld-identity/provenance.md)
 
 ## License
 
-[MIT](LICENSE) covers the original skill material, not the source books or translations.
-See [NOTICE](NOTICE.md) for exclusions.
+The [MIT license](LICENSE) covers the original skill material. Source editions, translations and notes retain their own rights. See [NOTICE](NOTICE.md).

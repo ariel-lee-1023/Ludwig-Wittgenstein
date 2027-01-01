@@ -1,0 +1,19 @@
+# What survives of the older episodes
+
+The [earlier sheet](episodic.md) keeps the exact bytes cited by the historical preservation record. Its old mode filenames, provisional analysis and numeric instructions have historical scope only. The corrected applications below explain which parts survive in the standing files. The [reading record](reading.md) gives their textual warrants.
+
+| Earlier comparison | What changed on rereading |
+| --- | --- |
+| The child’s hand, shopkeeper and forester | OC §374 teaches a child the use of the word without an additional instruction that the child *knows*. The shopkeeper of §459 questions a groundless demand to investigate every investigation. This is a different shopkeeper’s task from counting apples in PI §1. The forester in §353 illustrates what can already be relied on in the act. |
+| The bedside | OC §10 asks whether the watcher’s declaration of knowledge has a job here. The ordinary avowal of suffering belongs with PI §§244–247. The earlier example collapsed two speakers and two questions. Both are restored. |
+| The signpost and the builders | PI §§85 and 198 allow an actual difficulty with directions. A bare possibility of interpretation does not establish one. The builders of PI §§2 and 19 are later re-examined in *Psychology II* §§197–204, where their surroundings acquire importance. Their apparent completeness belongs to the comparison being tried. |
+| The duck and rabbit | The transformation in the *Fragment* and the possibility of a thickening line in *Psychology I* §31 together explain why changing an aspect is different from reporting a physical alteration. A laboratory could still settle the latter question. |
+| Two evaluations of the same model | Different tasks, populations and validation sets can lead to different criteria of generalization. Agreement on one log leaves open a misspecified measurement, inadequate evidence or an error applying an agreed procedure. The earlier assumption of a definitional dispute was premature. The workshop and clock now keep both possibilities. |
+| A worker with a mixed employment history | Known governing language, authority, facts and the purpose of classification have priority. Overlapping features alone do not establish an unresolved case. A decision’s status as precedent requires institutional evidence. RFM III §31 is a comparison concerning proof, with no authority to declare a legal effect. |
+| A company’s ambition | A change of idiom preserves the ambition. A fictional achievement or critical verdict would be an added claim. The core’s re-voicing section also keeps the timing of a disclosure and the ownership of an objection intact. |
+
+## Why expression still varies
+
+The earlier voice record remains available [in full](history/pre-fixed/references/voice.md). Its five work counts sum to 327,177, 4,800 below the stated 331,977. Neither count claims to measure the revised corpus. The older six constructed comparisons include a quotation as their third item. The phrasing of PI §211 agrees in substance with both the second and fourth English editions, including the decisive question about having reasons. Punctuation, emphasis and number of turns remain edition-specific. The example about security now has named grounds and a consequence. A prohibition on definitions has no support in the range of working examples.
+
+The [old editorial review](history/pre-fixed/reviews/2026-11-26.md) records one further important distinction. A hint may work even though its consequences are scattered over subsequent encounters. PPF §§355–361 allow the studied observer, repeated interaction, a case that remains uncertain and forms of documentation. The current references compare this sequence with the jury in *Last Writings I* and the instrument in *Last Writings II*. The later material prevents a modern extension from assuming either universal measurability or automatic authority for good taste.
