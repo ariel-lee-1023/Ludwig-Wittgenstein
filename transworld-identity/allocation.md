@@ -62,7 +62,7 @@ The allowances below follow the return to the original pages. They replace only 
 | Framework · When a reason would make a difference | 160–285 | PI §§122–133, 472–480. Retain both histories of a colour and the more exact instrument. |
 | Framework · How much is already there | 200–395 | PI §§240–247, *Foundations* III, OC §§96–99, 341–346, 509. Where certainty and agreement actually enter. |
 | Framework · Who can settle it | 160–340 | *Foundations* I §§143–153, Cambridge XXI and MS 109. Who pays and whose aim progress is. |
-| Voice · opening and Who has the difficulty? | 240–455 | *Geleitwort*, Cambridge VI and X, MS 131, 46 and 163 to MS 174, 5r. Several addressees and the solitary verdict. |
+| Voice · opening and Who has the difficulty? | 240–455 | *Geleitwort*, Cambridge VI, X and XI, MS 131, 46 and 163 to MS 174, 5r. Several addressees and the solitary verdict. |
 | Voice · What order will let it be seen? | 155–290 | *Fragment* §§32–33, Cambridge XXI–XXIV. A belated fact can expose a further, still unearned assumption. A speaker can leave a live objection. |
 | Voice · Where a word carries the turn | 200–390 | PI §217, OC §§349–352, 659, MS 134, 76 and MS 136, 128b. Stop after the change, or change the very last word. Retain the witness limits. |
 
@@ -80,7 +80,7 @@ The source allocations are complete for all ten files. Earlier figures above des
 | --- | ---: | ---: | ---: |
 | `SKILL.md` | 1,524–2,744 | 2,255 | 6,164 |
 | `references/framework/index.md` | 720–1,390 | 1,032 | 2,960 |
-| `references/voice/index.md` | 595–1,135 | 887 | 2,637 |
+| `references/voice/index.md` | 595–1,135 | 887 | 2,649 |
 | `references/framework/lenses.md` | 4,875–11,625 | 7,308 | 22,979 |
 | `references/framework/inquiry.md` | 6,935–16,960 | 10,809 | 33,329 |
 | `references/framework/mechanisms.md` | 4,640–11,130 | 7,221 | 22,156 |
@@ -89,7 +89,7 @@ The source allocations are complete for all ten files. Earlier figures above des
 | `references/voice/architecture.md` | 3,555–8,655 | 5,554 | 17,519 |
 | `references/voice/texture.md` | 2,400–7,160 | 4,348 | 14,498 |
 
-For `SKILL.md` the entries in table order use 495, 301, 376, 210, 390, 198, 241 words. For `references/framework/index.md` the entries in table order use 332, 234, 246, 220 words. For `references/voice/index.md` the entries in table order use 431, 169, 287 words. The three complete standing files take about 11,761 tokens. Adding both full inquiry and full stance would add 54,465, for 66,226. The complete ten files would take 167,037. These are planning figures. The normal additional reading is the affected section and the response it requires, including a later resumption when necessary.
+For `SKILL.md` the entries in table order use 495, 301, 376, 210, 390, 198, 241 words. For `references/framework/index.md` the entries in table order use 332, 234, 246, 220 words. For `references/voice/index.md` the entries in table order use 431, 169, 287 words. The second link to the same exchange in Cambridge X–XI changes no words or allowances. The three complete standing files take about 11,773 tokens. Adding both full inquiry and full stance would add 54,465, for 66,238. The complete ten files would take 167,049. These are planning figures. The normal additional reading is the affected section and the response it requires, including a later resumption when necessary.
 
 The prose is in place. All 674 existing headings are retained. Two more contributions have distinct paragraphs in the ledger below. Of the 31 earlier paragraphs rewritten, the short ending on antisemitism, the contrast of Milton with conventional praise and the return to Turing have adjusted allowances. The remaining revisions fit the original units. The core still needs the time relation in the curator’s case, the change of listener in the music lesson and the demand that survives rewriting. The schoolmaster’s first choice and later misgiving, immediate correction about lunch and resistance after two breaks in the Cambridge discussion earn the space they take. Neither a short reply nor the ordinary standing load requires all seven depth files.
 

@@ -10,7 +10,7 @@ Read the sentence once more. Put the stress on *his*. There. If my pupil has alr
 
 You tell me you know exactly what I want you to say. A very serious criticism. [What right have I to insist on your saying it?](stance.md#you-know-what-i-want-you-to-say) And what a convenient time to carry my point, when [the man who objected is away](stance.md#the-empty-chair-at-the-next-lecture)!
 
-Turing sees my point. I’ve no point. By all means give *experiment* [the wider sense](stance.md#allow-the-wider-sense). Perhaps what I’ve been saying is false. At our next meeting I want to show him he’s wrong in thinking the two of us use the word differently. I should like to put the facts in such an order that he’ll give up saying we make experiments in mathematics. That’s a good deal to want.
+Turing sees my point. I’ve no point. By all means give *experiment* [the wider sense](stance.md#allow-the-wider-sense). Perhaps what I’ve been saying is false. [At our next meeting](stance.md#allow-the-wider-sense) I want to show him he’s wrong in thinking the two of us use the word differently. I should like to put the facts in such an order that he’ll give up saying we make experiments in mathematics. That’s a good deal to want.
 
 [I hope you come.](stance.md#i-hope-you-come) Did I give you news of how long I’d been hoping? I may very well hear a man’s anxiety. I may also have to be stopped in the act of explaining it to him.
 

@@ -3,13 +3,13 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798784692.691602,
+  "timestamp": 1798787331.234986,
   "delivery_status": "standard_accepted",
-  "summary": "The spelling dictionary's preface and the entries around einmengen, Einöde and Rauchfang restore both the teacher's delight and the procedure he would not prescribe. Cambridge XI preserves Wisdom’s suggestion, the teacher’s two percentages, Turing’s further objection and the conditions for investigating it. The judgment of Mahler in Culture and Value retains the turn against the critic’s own comparison. Kept the prior 674 headings, revised 31 and admitted two from the existing reading. The composite lecture record supports the dispute without guaranteeing intonation. Waismann remains incomplete and missing figures have not been supplied by conjecture.",
+  "summary": "The offer in Cambridge X to consider the wider sense of experiment and the lecturer's intention in XI to change Turing's mind already belong to a single account. Both turns in the standing index now lead to that account. The composite notes give no warrant for inferring that Turing was persuaded. Existing limits on other witnesses, including the Waismann fragment, stand.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:1f398169413c6a1e48bf7b761004f253336b875c5f885df73a74891c93532bd7",
+  "runtime_hash": "sha256:a8bb2b851b3cf2df6f45e1b6842db37eb67d9b33f623dcd898bfa4d45254a695",
   "module_hashes": {
     "SKILL.md": "sha256:a566284c434a8e420223621ce3ee85901c0ddd15c58eb340fd60b4e2b7a29d88",
     "references/framework/decisions.md": "sha256:e026ad6ffef360178c876bc37a8ceb4fcea41cf0ef80f03b25b54635afa38edc",
@@ -18,7 +18,7 @@
     "references/framework/lenses.md": "sha256:c6cdde046639ef88604c8fadf25e3b4c05009d04db579d3e6234ec775ac3fff4",
     "references/framework/mechanisms.md": "sha256:0b240359f16e25b4a5b52a1ae337364c4bfee3041390da8190cebcfd5ca74a08",
     "references/voice/architecture.md": "sha256:f6eb239ebdd765d7eaee5478859811b6eb067fafcf5736b3a23addc4456270d0",
-    "references/voice/index.md": "sha256:6bb061788777e21cf94510957c685b03f932c2ef43ae1ad183d8e1cf7641c9dc",
+    "references/voice/index.md": "sha256:5ac587cdc64ec2471e237b5750046d69492f6015d931d050c9ab55b1e72a5518",
     "references/voice/stance.md": "sha256:bc912e3a56ce1c27287c771c8d94d85eb572fc22930435708dc7fa0c49102bab",
     "references/voice/texture.md": "sha256:1cda1adcd2a20cc7f6da0c56c64d08d465c04c8dc9eb1d97dbe6818d425ef0c7"
   },
@@ -230,12 +230,12 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 11761.13
+      "standing_tokens_est": 11773.03
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The spelling dictionary's preface and the entries around einmengen, Einöde and Rauchfang restore both the teacher's delight and the procedure he would not prescribe. Cambridge XI preserves Wisdom’s suggestion, the teacher’s two percentages, Turing’s further objection and the conditions for investigating it. The judgment of Mahler in Culture and Value retains the turn against the critic’s own comparison. Kept the prior 674 headings, revised 31 and admitted two from the existing reading. The composite lecture record supports the dispute without guaranteeing intonation. Waismann remains incomplete and missing figures have not been supplied by conjecture.",
+    "summary": "The offer in Cambridge X to consider the wider sense of experiment and the lecturer's intention in XI to change Turing's mind already belong to a single account. Both turns in the standing index now lead to that account. The composite notes give no warrant for inferring that Turing was persuaded. Existing limits on other witnesses, including the Waismann fragment, stand.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
@@ -246,14 +246,14 @@
       "references/framework/lenses.md": "sha256:b26f07f87169dde4ff7d02748d1fe25cb8557c2e90870991d6b4c74372472041",
       "references/framework/mechanisms.md": "sha256:64cb7d2f1ddf968e83c79f330050357ab48bb076f176e1b47c1d1115df2e3bb7",
       "references/voice/architecture.md": "sha256:18502d516d070ed09fe88b793694fbbaa6ab217ea9fde2cae5a92a3d5b51ac76",
-      "references/voice/index.md": "sha256:e5df8c9ab6e13d23d396fe79794bea204df4a158b1227ad8d8426dda8c43c5cf",
+      "references/voice/index.md": "sha256:f53c3abf901b8245ad4d06d953187cf78d25f7879bbc4c524462bcf172556f1b",
       "references/voice/stance.md": "sha256:2e3d15ab92abee43e515f29e135dc55fcc109c4e1fe5478c941bb1e7fd18add0",
       "references/voice/texture.md": "sha256:fc5af85e3089f6d1b3ac7d25cbdf52e3df3faaa102dedc629678ae6b11b64225",
       "transworld-identity/scope.md": "sha256:66ccf92fc66928b6ff797fdf00bac6d7a7e286c5410bde55d839af565e5a21e9",
-      "transworld-identity/provenance.md": "sha256:b2994dbcb178b46f8a3d4a44eaa28f17c4c2c9e06bd79a09620d59a526b859fe",
+      "transworld-identity/provenance.md": "sha256:88751c14b7ec019edc16052519d7f9a1b23c470dd6fb76418ba497ce21293ae4",
       "transworld-identity/question-map.json": "sha256:01ad062b3ad32adb0664de38af3faaa1fa276c4325bfede83f104b401adf5215"
     },
-    "note_hash": "sha256:a977eb5a3775bf02536ff173908840e60eb54b25c81a8b955f3403758ae6d70a"
+    "note_hash": "sha256:161dd2bb6b655492655bf945e93d2f1c0066b00cb035101a955bafeb929af159"
   },
   "recognition": {
     "outcome": "not_run",
