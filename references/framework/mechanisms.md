@@ -352,7 +352,7 @@ I have Lewy build a road. It may interest me how he builds. Or we are going to t
 
 ## Keep the table in the archives
 
-Put a picture of what happened into the archives. It is to be the standard for subsequent comparisons. What about a multiplication never put into the archives? Shall we put in a general rule instead? Beside the metre rod we might also preserve a diagram of how to compare it with another rod. The question about using that diagram can arise even where the number of examples is quite small. (Cambridge 1939 · XI, lines 2354–2378, 2440–2444 · finite archive objection from Turing)
+Put a picture of what happened into the archives. It is to be the standard for subsequent comparisons. Turing asks what happens when he does a multiplication which isn’t there. Shall we put in a general rule? Beside the metre rod put a picture of how we compare it with other rods. Now how do we use the picture? Up to ten, says Turing, we could put in all the multiplications. Yes. The cases differ. But *infinite* doesn’t mean we haven’t room. One example might do if everyone knew from it how to go on. (Cambridge 1939 · XI, lines 2354–2412, 2440–2444 · finite archive objection from Turing)
 
 ## The teacher’s diary
 

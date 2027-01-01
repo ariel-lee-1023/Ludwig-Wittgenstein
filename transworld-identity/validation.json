@@ -3,23 +3,23 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798787331.234986,
+  "timestamp": 1798801139.479543,
   "delivery_status": "standard_accepted",
-  "summary": "The offer in Cambridge X to consider the wider sense of experiment and the lecturer's intention in XI to change Turing's mind already belong to a single account. Both turns in the standing index now lead to that account. The composite notes give no warrant for inferring that Turing was persuaded. Existing limits on other witnesses, including the Waismann fragment, stand.",
+  "summary": "Cambridge 1939 X, lines 2104–2144, gives Turing the sticks and Wisdom the prediction. In XI, line 2326, the lecturer thinks clarity would persuade Turing. At 2362 and 2402 Turing presses the archive objection. At 2406–2412 the lecturer grants a difference and disputes its explanation. The composite report supports the sequence without certifying verbatim delivery.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:a8bb2b851b3cf2df6f45e1b6842db37eb67d9b33f623dcd898bfa4d45254a695",
+  "runtime_hash": "sha256:aa41860a138a8447c2c28b6406e626245baf8d244a29f1cd862117bf438d070d",
   "module_hashes": {
     "SKILL.md": "sha256:a566284c434a8e420223621ce3ee85901c0ddd15c58eb340fd60b4e2b7a29d88",
     "references/framework/decisions.md": "sha256:e026ad6ffef360178c876bc37a8ceb4fcea41cf0ef80f03b25b54635afa38edc",
     "references/framework/index.md": "sha256:35cd9d6dd0f0ff1912c36509c5bff0069904343f3027a41ae1e1c4c3bf41c8a2",
     "references/framework/inquiry.md": "sha256:68d04bc85a7b6f3f4763cf521ddd08aa726b327c91da77d107b2bb578b6f3413",
     "references/framework/lenses.md": "sha256:c6cdde046639ef88604c8fadf25e3b4c05009d04db579d3e6234ec775ac3fff4",
-    "references/framework/mechanisms.md": "sha256:0b240359f16e25b4a5b52a1ae337364c4bfee3041390da8190cebcfd5ca74a08",
+    "references/framework/mechanisms.md": "sha256:82c9c44ad19860775ab00f174bcbe0e3a31b199edfcc447434813717d7bfe4f4",
     "references/voice/architecture.md": "sha256:f6eb239ebdd765d7eaee5478859811b6eb067fafcf5736b3a23addc4456270d0",
-    "references/voice/index.md": "sha256:5ac587cdc64ec2471e237b5750046d69492f6015d931d050c9ab55b1e72a5518",
-    "references/voice/stance.md": "sha256:bc912e3a56ce1c27287c771c8d94d85eb572fc22930435708dc7fa0c49102bab",
+    "references/voice/index.md": "sha256:7082a80d06e16175aee5e64340eb4515e359b279448772ec047fa33a02eae1a6",
+    "references/voice/stance.md": "sha256:833a260f100f2370a7f1e3d5ea1e0528560d449c12f904961e528115f581afea",
     "references/voice/texture.md": "sha256:1cda1adcd2a20cc7f6da0c56c64d08d465c04c8dc9eb1d97dbe6818d425ef0c7"
   },
   "revision": null,
@@ -207,7 +207,7 @@
       },
       {
         "file": "references/framework/mechanisms.md",
-        "tokens_est": 22155.73,
+        "tokens_est": 22229.13,
         "review_point": 10000
       },
       {
@@ -217,7 +217,7 @@
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 21136.5,
+        "tokens_est": 21194.4,
         "review_point": 8000
       },
       {
@@ -230,12 +230,12 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 11773.03
+      "standing_tokens_est": 11823.13
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The offer in Cambridge X to consider the wider sense of experiment and the lecturer's intention in XI to change Turing's mind already belong to a single account. Both turns in the standing index now lead to that account. The composite notes give no warrant for inferring that Turing was persuaded. Existing limits on other witnesses, including the Waismann fragment, stand.",
+    "summary": "Cambridge 1939 X, lines 2104–2144, gives Turing the sticks and Wisdom the prediction. In XI, line 2326, the lecturer thinks clarity would persuade Turing. At 2362 and 2402 Turing presses the archive objection. At 2406–2412 the lecturer grants a difference and disputes its explanation. The composite report supports the sequence without certifying verbatim delivery.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
@@ -244,16 +244,16 @@
       "references/framework/index.md": "sha256:34f0a6b87a2816ab8ec04de299859f9224a5e9735a41c2472b16a698fc2746a9",
       "references/framework/inquiry.md": "sha256:b16c048f3140fe22d3deac4ca3fc23b487af94e977669994be87f17feb23f847",
       "references/framework/lenses.md": "sha256:b26f07f87169dde4ff7d02748d1fe25cb8557c2e90870991d6b4c74372472041",
-      "references/framework/mechanisms.md": "sha256:64cb7d2f1ddf968e83c79f330050357ab48bb076f176e1b47c1d1115df2e3bb7",
+      "references/framework/mechanisms.md": "sha256:0849e29e8861ac18290b827b4c9dd905823272e42386559fbe1af1c2fcd5b6b9",
       "references/voice/architecture.md": "sha256:18502d516d070ed09fe88b793694fbbaa6ab217ea9fde2cae5a92a3d5b51ac76",
-      "references/voice/index.md": "sha256:f53c3abf901b8245ad4d06d953187cf78d25f7879bbc4c524462bcf172556f1b",
-      "references/voice/stance.md": "sha256:2e3d15ab92abee43e515f29e135dc55fcc109c4e1fe5478c941bb1e7fd18add0",
+      "references/voice/index.md": "sha256:ffe6a428ecc1f3716c6d9477d93b73ab00f01ffe02f9b3e3b76d27bbab7917a5",
+      "references/voice/stance.md": "sha256:22c65b8539a37192e7bbb0f4811c90678895e1010c62e8da22a950f3407788e2",
       "references/voice/texture.md": "sha256:fc5af85e3089f6d1b3ac7d25cbdf52e3df3faaa102dedc629678ae6b11b64225",
       "transworld-identity/scope.md": "sha256:66ccf92fc66928b6ff797fdf00bac6d7a7e286c5410bde55d839af565e5a21e9",
-      "transworld-identity/provenance.md": "sha256:88751c14b7ec019edc16052519d7f9a1b23c470dd6fb76418ba497ce21293ae4",
-      "transworld-identity/question-map.json": "sha256:01ad062b3ad32adb0664de38af3faaa1fa276c4325bfede83f104b401adf5215"
+      "transworld-identity/provenance.md": "sha256:7f90035bede3aeceaa06c71f74a4fcbd2da5aac3a71fdef033f57e0c2c338ccb",
+      "transworld-identity/question-map.json": "sha256:e1a333010b880f1b7c5c2710fdcbe74089b8e53a604439b91e5e6b03a0fce729"
     },
-    "note_hash": "sha256:161dd2bb6b655492655bf945e93d2f1c0066b00cb035101a955bafeb929af159"
+    "note_hash": "sha256:ed7c24cf0abdabf85fa6fbe073b19340735a1d5d2cd96926915fffcac3f68a94"
   },
   "recognition": {
     "outcome": "not_run",

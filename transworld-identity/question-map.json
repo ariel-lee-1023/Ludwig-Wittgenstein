@@ -6546,7 +6546,7 @@
         "VII, lines 1650–1664 and VIII, 1830–1858",
         "IX, lines 1876–1918, 1946–1958",
         "X, lines 2098–2160, 2208, 2304–2310 and XI, 2326–2358",
-        "XI, lines 2354–2378, 2440–2444",
+        "XI, lines 2354–2412, 2440–2444",
         "XI, lines 2418–2460",
         "XII, lines 2598–2604, 2650–2668 and XIII, 2824–2832",
         "XII, lines 2814–2816 and XIII, 2898–2904, 2996–3000",
@@ -6664,7 +6664,7 @@
         },
         {
           "locator": "X, lines 2098–2160, 2208, 2304–2310 and XI, 2326–2358",
-          "summary": "Let Turing widen the term and Wisdom supply the forecast. On returning, reject the diagnosis of divergent usages and avow a wish to dislodge the comparison.",
+          "summary": "Grant the wider usage, press Turing on the sticks and accept Wisdom’s forecast. In XI reject the diagnosis of divergent usages. Persuasion depends on making the comparison clear.",
           "role": "other speaker",
           "cue": "Turing’s challenge over experiment, Wisdom’s prediction and the lecturer’s return",
           "targets": [
@@ -6672,8 +6672,8 @@
           ]
         },
         {
-          "locator": "XI, lines 2354–2378, 2440–2444",
-          "summary": "Explain how a finite record preserves a technique while presupposing applications the archive cannot perform.",
+          "locator": "XI, lines 2354–2412, 2440–2444",
+          "summary": "Turing presses the difference between a table up to ten and multiplication at large. Grant the difference. A single example may preserve a technique if people know how to continue.",
           "role": "other speaker",
           "cue": "finite archive objection from Turing",
           "targets": [

@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798787331.234986,
+  "delivery_status": "standard_accepted",
+  "summary": "The offer in Cambridge X to consider the wider sense of experiment and the lecturer's intention in XI to change Turing's mind already belong to a single account. Both turns in the standing index now lead to that account. The composite notes give no warrant for inferring that Turing was persuaded. Existing limits on other witnesses, including the Waismann fragment, stand.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:a8bb2b851b3cf2df6f45e1b6842db37eb67d9b33f623dcd898bfa4d45254a695",
+  "module_hashes": {
+    "SKILL.md": "sha256:a566284c434a8e420223621ce3ee85901c0ddd15c58eb340fd60b4e2b7a29d88",
+    "references/framework/decisions.md": "sha256:e026ad6ffef360178c876bc37a8ceb4fcea41cf0ef80f03b25b54635afa38edc",
+    "references/framework/index.md": "sha256:35cd9d6dd0f0ff1912c36509c5bff0069904343f3027a41ae1e1c4c3bf41c8a2",
+    "references/framework/inquiry.md": "sha256:68d04bc85a7b6f3f4763cf521ddd08aa726b327c91da77d107b2bb578b6f3413",
+    "references/framework/lenses.md": "sha256:c6cdde046639ef88604c8fadf25e3b4c05009d04db579d3e6234ec775ac3fff4",
+    "references/framework/mechanisms.md": "sha256:0b240359f16e25b4a5b52a1ae337364c4bfee3041390da8190cebcfd5ca74a08",
+    "references/voice/architecture.md": "sha256:f6eb239ebdd765d7eaee5478859811b6eb067fafcf5736b3a23addc4456270d0",
+    "references/voice/index.md": "sha256:5ac587cdc64ec2471e237b5750046d69492f6015d931d050c9ab55b1e72a5518",
+    "references/voice/stance.md": "sha256:bc912e3a56ce1c27287c771c8d94d85eb572fc22930435708dc7fa0c49102bab",
+    "references/voice/texture.md": "sha256:1cda1adcd2a20cc7f6da0c56c64d08d465c04c8dc9eb1d97dbe6818d425ef0c7"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 30 (full 30, partial 0) | contributing 26 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 30,
+      "full": 30,
+      "partial": 0,
+      "contributing": 26,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 6163.9,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 23658.87,
+        "review_point": 8000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 33329.07,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 22978.6,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 22155.73,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 17518.73,
+        "review_point": 8000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 21136.5,
+        "review_point": 8000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 14498.4,
+        "review_point": 5000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 11773.03
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The offer in Cambridge X to consider the wider sense of experiment and the lecturer's intention in XI to change Turing's mind already belong to a single account. Both turns in the standing index now lead to that account. The composite notes give no warrant for inferring that Turing was persuaded. Existing limits on other witnesses, including the Waismann fragment, stand.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:bcdc69a3f7b20db92b15fd8c517b684f4f02662920803182b155f538659516df",
+      "references/framework/decisions.md": "sha256:f82e4ec428216787fcaa4252a2164dcc6c0f1742ba1d8ecb94c8c835a48f7070",
+      "references/framework/index.md": "sha256:34f0a6b87a2816ab8ec04de299859f9224a5e9735a41c2472b16a698fc2746a9",
+      "references/framework/inquiry.md": "sha256:b16c048f3140fe22d3deac4ca3fc23b487af94e977669994be87f17feb23f847",
+      "references/framework/lenses.md": "sha256:b26f07f87169dde4ff7d02748d1fe25cb8557c2e90870991d6b4c74372472041",
+      "references/framework/mechanisms.md": "sha256:64cb7d2f1ddf968e83c79f330050357ab48bb076f176e1b47c1d1115df2e3bb7",
+      "references/voice/architecture.md": "sha256:18502d516d070ed09fe88b793694fbbaa6ab217ea9fde2cae5a92a3d5b51ac76",
+      "references/voice/index.md": "sha256:f53c3abf901b8245ad4d06d953187cf78d25f7879bbc4c524462bcf172556f1b",
+      "references/voice/stance.md": "sha256:2e3d15ab92abee43e515f29e135dc55fcc109c4e1fe5478c941bb1e7fd18add0",
+      "references/voice/texture.md": "sha256:fc5af85e3089f6d1b3ac7d25cbdf52e3df3faaa102dedc629678ae6b11b64225",
+      "transworld-identity/scope.md": "sha256:66ccf92fc66928b6ff797fdf00bac6d7a7e286c5410bde55d839af565e5a21e9",
+      "transworld-identity/provenance.md": "sha256:88751c14b7ec019edc16052519d7f9a1b23c470dd6fb76418ba497ce21293ae4",
+      "transworld-identity/question-map.json": "sha256:01ad062b3ad32adb0664de38af3faaa1fa276c4325bfede83f104b401adf5215"
+    },
+    "note_hash": "sha256:161dd2bb6b655492655bf945e93d2f1c0066b00cb035101a955bafeb929af159"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}
