@@ -1069,14 +1069,14 @@
     {
       "id": "W-Culture",
       "source": "Culture and Value",
-      "locator": "1930 sketch for a foreword, pp. 6–8e; revised pp. 8–10e • Sketch for a foreword, revised p. 8e, MS 109 • MS 111, 119, 19 August 1931; revised pp. 21–22e • 1931, revised p. 23e, paragraph on Western calibrations • MS 137, 135a, 28 December 1948; revised p. 88e • MS 137, 112b, 29 November and 122a, 11 December 1948",
+      "locator": "1930 sketch for a foreword, pp. 6–8e; revised pp. 8–10e • Sketch for a foreword, revised pp. 8–9e, MS 109 • MS 111, 119, 19 August 1931; revised pp. 21–22e • 1931, revised p. 23e, paragraph on Western calibrations • MS 137, 135a, 28 December 1948; revised p. 88e • MS 137, 112b, 29 November and 122a, 11 December 1948",
       "attribution": "Ludwig Wittgenstein / 1931 cultural judgment including the classification of Weininger / neighbouring reflections on inheritance and continuation",
       "group_id": "W-Preface1930",
       "situation": "Construction, shared cultural expression and historical classification",
       "audience": "A writer at odds with the aspirations of his civilization",
       "available_information": "A loss of common forms can shift the visible expenditure of human energy",
       "constraints": "The dated judgments include contested historical comparisons",
-      "observation": "The foreword values clarity as an end. Heat spent on resistance can be invisible in the distance travelled. A distorted standard can impoverish both praise and blame. The possibility of good spirits surviving under a regime leaves open a conditional claim about the loss of humour as a way of seeing. A broken tradition cannot simply be resumed at will.",
+      "observation": "The foreword values clarity as an end and professes indifference to the typical scientist’s approval. Heat spent on resistance can be invisible in the distance travelled. A distorted standard can impoverish both praise and blame. The possibility of good spirits surviving under a regime leaves open a conditional claim about the loss of humour as a way of seeing. A broken tradition cannot simply be resumed at will.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Show what is being used as a model before attributing a necessary history to another people"
@@ -1336,7 +1336,7 @@
       "audience": "A proposed Cambridge general audience",
       "available_information": "The tennis player and the liar can offer the same excuse",
       "constraints": "The surviving English text is a prepared lecture, delivery context probable",
-      "observation": "A row of expressions widens the field. The same reply encounters different demands. Adding every feeling of the readers to a book of all facts still lacks the absolute judgment. The speaker anticipates the inadequacy objection and insists on the significance of the inclination he has described.",
+      "observation": "The lecturer rejects the agreeable appearance of understanding and accepts the possibility of complete disagreement. A row of expressions widens the field. The same reply encounters different demands. Adding every feeling of the readers to a book of all facts still lacks the absolute judgment. The speaker anticipates the inadequacy objection and insists on the significance of the inclination he has described.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Retain the order of the comparisons and the speaker’s respect for the impulse at the limit"
@@ -1401,7 +1401,7 @@
       "audience": "Austrian pupils and their teachers",
       "available_information": "Dictation worked but every private copy required laborious checking",
       "constraints": "Reported trial size and the printed list are distinct",
-      "observation": "The teacher separates spelling from the ability to correct another child. The result is worth keeping when the production method has to be abandoned. The proposed order makes space for predictable errors. In the printed list a different article or plural can show the relevant identity of a word.",
+      "observation": "The teacher rejects the purported measure of the average and the choice of that average as a goal. Each pupil must be able to correct his own work. The result is worth keeping when the production method has to be abandoned. The proposed order makes space for predictable errors. In the printed list a different article or plural can show the relevant identity of a word.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Ask where this learner will search, how a failure to find can mislead and which comparison will help"
@@ -1993,14 +1993,14 @@
     {
       "id": "W-Objection",
       "source": "Cambridge 1939",
-      "locator": "II, lines 584–614 and III, 622–632 • VI, lines 1442–1450, 1492–1502 and VIII, 1696–1704 • X, lines 2098–2112, 2208, 2308–2310 and XI, 2326–2328 • XIV, lines 3088–3096 and note 2, line 6728 • XXXI, lines 6536–6544",
-      "attribution": "report of an exchange with Turing / Turing’s reported objection, lecturer’s response and resumption / Turing’s challenge over experiment / lecturer’s qualification of the previous description / last warning in the lecture report",
+      "locator": "II, lines 584–614 and III, 622–632 • VI, lines 1442–1450, 1492–1502 and VIII, 1696–1704 • X, lines 2098–2160, 2208, 2304–2310 and XI, 2326–2358 • XIV, lines 3088–3096 and note 2, line 6728 • XXXI, lines 6536–6544",
+      "attribution": "report of an exchange with Turing / Turing’s reported objection, lecturer’s response and resumption / Turing’s challenge over experiment, Wisdom’s prediction and the lecturer’s return / lecturer’s qualification of the previous description / last warning in the lecture report",
       "group_id": "W-Cambridge",
       "situation": "A general claim about learning, experiment or persuasion meets resistance",
       "audience": "Students and colleagues in the Cambridge course",
       "available_information": "The record includes reported objections and resumption at another lecture",
       "constraints": "Diamond’s editorial composite does not establish exact wording",
-      "observation": "Turing’s objection leads to a variation in how numbers are learned. Agreement in the room receives a reservation. A wider use of experiment is entertained. The account of proof as persuasion is qualified. The last warning about jargon tests whether the lesson has left an independent capacity.",
+      "observation": "Turing’s objection leads to a variation in how numbers are learned. Agreement in the room receives a reservation. A wider use of experiment is entertained. After Wisdom’s forecast and Turing’s further questions, the lecturer rejects the suggestion that he and Turing merely use the word differently. Their agreement is not established. The account of proof as persuasion is qualified. The last warning about jargon tests whether the lesson has left an independent capacity.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Let an objector alter the comparison and specify what is left of the claim"
@@ -2031,7 +2031,7 @@
           "heading": "The empty chair at the next lecture"
         },
         {
-          "speaker": "Turing’s challenge over experiment",
+          "speaker": "Turing’s challenge over experiment, Wisdom’s prediction and the lecturer’s return",
           "heading": "Allow the wider sense"
         },
         {
@@ -2047,14 +2047,14 @@
     {
       "id": "W-Bridge",
       "source": "Cambridge 1939",
-      "locator": "XXI, lines 4752–4760 and XXII, 4768–4776, 4934–4942, 4966–4972, 5014–5022 • XXIII, lines 5030–5034, 5146–5160, 5176–5184, 5194–5216",
+      "locator": "XXI, lines 4752–4760 and XXII, 4768–4776, 4930–4950, 4966–4972, 5014–5022 • XXIII, lines 5030–5048, 5146–5184, 5190–5230 and XXIV, 5238–5246",
       "attribution": "Turing’s objection about application and a further objection at the close / Turing’s objection to avoiding suspect routes by feel remains distinct",
       "group_id": "W-Cambridge",
       "situation": "A contradiction might affect the use of a calculation in bridge construction",
       "audience": "Turing and the lecturer, in a composite classroom report",
       "available_information": "A physical result and the inferential procedure are both at issue",
       "constraints": "The suggested repair is itself challenged and the text contains variant reports",
-      "observation": "Turing raises the use of a flawed system. The lecturer asks for the route from calculation to result, proposes a restriction, then returns to the dispute. The deeper objection concerns another way to reach arbitrary results. A limited use and a claim to found arithmetic are distinguished.",
+      "observation": "Turing raises the use of a flawed system. The lecturer asks for the route from calculation to result, proposes a restriction, then returns to the dispute. The deeper objection concerns another way to reach arbitrary results. A limited use survives for the lecturer, who rejects the foundational claim even without the contradiction. Turing asks for a change in the calculus and opposes reliance on a feeling for what to avoid. The lecturer moves to calculating and then to the laws of thought without securing assent.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Preserve the actual challenge through the following lecture and ask which use would remain"
@@ -2156,12 +2156,12 @@
     {
       "id": "W-Lookup",
       "source": "Wörterbuch für Volksschulen",
-      "locator": "E, PDF 67–68, between einmengen and Einöde, with Geleitwort p. 6 • I, PDF 129–130, im and in • R, PDF 228–229, Rat, raten and Rate • V, PDF 311, verdienen, and Z, PDF 345, Zweck and Zwecke",
+      "locator": "E, PDF 67–68, between einmengen and Einöde, and R, PDF 229, with Geleitwort p. 6 • I, PDF 129–130, im and in • R, PDF 228–229, Rat, raten and Rate • V, PDF 311, verdienen, and Z, PDF 345, Zweck and Zwecke",
       "attribution": "comparison of the school typescript and the separate list / Austrian dialect in the school examples / Austrian school list, 1926 / two entries in the 1926 list, applied together",
       "group_id": "W-Dictionary",
       "situation": "A promised solution to a spelling difficulty has to work for a child trying the actual sequence.",
       "audience": "An Austrian teacher and pupils using their own forms",
-      "available_information": "The preface mentions Einnahme. The supplied E sequence proceeds from einmengen to Einöde. The child’s dialect has in twice. An identical article can precede different plurals.",
+      "available_information": "The preface mentions Einnahme. The supplied E sequence proceeds from einmengen to Einöde. R includes Rauchfang, its plural and the compound for a chimney sweep. The child’s dialect has in twice. An identical article can precede different plurals.",
       "constraints": "The typescript and the printed list have separate histories. The typography has been changed.",
       "observation": "The two occurrences of in test what to copy. Moving from Verdienst to Zwecke removes the uniquely helpful article. The argument about a search and the effectiveness of this list can come apart.",
       "claim_type": "editorial_synthesis",
@@ -2187,7 +2187,7 @@
       },
       "passages": [
         {
-          "locator": "E, PDF 67–68, between einmengen and Einöde, with Geleitwort p. 6",
+          "locator": "E, PDF 67–68, between einmengen and Einöde, and R, PDF 229, with Geleitwort p. 6",
           "speaker": "comparison of the school typescript and the separate list",
           "heading": "Is my example in my book?"
         },
@@ -2272,7 +2272,7 @@
     {
       "id": "W-Epoch",
       "source": "Culture and Value",
-      "locator": "MS 109, 200, 5 November 1930, revised pp. 7–8e • MS 162b, 67r and 68v, 2 July and 14 August 1940, revised pp. 44–45e • MS 131, 66, 19 August 1946 and MS 133, 90, 7 January 1947 • MS 134, 141 and 143, 13–14 April 1947, revised pp. 69–71e • MS 135, 14, 14 July 1947 and MS 136, 18b, 21 December 1947, revised pp. 71–73e • MS 137, 76a, 19 October 1948 and MS 138, 3a–4a, 18 January 1949, revised pp. 84–85, 90–91e",
+      "locator": "MS 109, 200, 5 November 1930, revised pp. 7–8e • MS 162b, 67r and 68v, 2 July and 14 August 1940, revised pp. 44–45e • MS 131, 66c, 19 August 1946 and MS 133, 90, 7 January 1947 • MS 134, 141 and 143, 13–14 April 1947, revised pp. 69–71e • MS 135, 14, 14 July 1947 and MS 136, 18b, 21 December 1947, revised pp. 71–73e • MS 137, 76a, 19 October 1948 and MS 138, 3a–4a, 18 January 1949, revised pp. 84–85, 90–91e",
       "attribution": "objection to Renan / on the ethnological comparison / a wartime aftermath and a later possibility / a hypothetical revolt and a warning at a booking office / late conjectures in the revised translation beside the alienation of 1930 / a comparison of architectural tasks and a limit on the writer’s judgment",
       "group_id": "W-Culture",
       "situation": "A critic of scientific civilization may attribute too much to knowing what he detests.",
@@ -2313,7 +2313,7 @@
           "heading": "Another history for this idea"
         },
         {
-          "locator": "MS 131, 66, 19 August 1946 and MS 133, 90, 7 January 1947",
+          "locator": "MS 131, 66c, 19 August 1946 and MS 133, 90, 7 January 1947",
           "speaker": "a wartime aftermath and a later possibility",
           "heading": "The outcry I welcomed"
         },
@@ -2406,14 +2406,14 @@
     {
       "id": "W-Retract",
       "source": "On Certainty",
-      "locator": "§§318–321 • §§396–405 • §§431–443 • §§349, 451–454, 460–461 • §§638–650 • §659 • §§667–676",
-      "attribution": "explicit misgiving about a return to the Tractatus / reopening Moore's case / Ludwig Wittgenstein / withdrawal of one objection to Moore / immediate counterexample to the impossibility of a mistake",
+      "locator": "§§318–321 • §§396–405 • §§431–443 • §§349, 451–454, 460–461 • §§638–650 • §§659–663 • §§667–676",
+      "attribution": "explicit misgiving about a return to the Tractatus / reopening Moore's case / Ludwig Wittgenstein / withdrawal of one objection to Moore / immediate counterexample, then refusal of a second doubt in 1951",
       "group_id": "W-Certainty",
       "situation": "An assurance sounds idle in the example. Does this make it objectionable in every use?",
       "audience": "A critic of Moore now revising his own objection",
       "available_information": "The critic retracts a purported ambiguity about a tree. A witness stands close to a conversation. The time since lunch and the circumstances of flight are altered.",
       "constraints": "Last notebooks with changes of direction. Agreement with Moore at one point leaves others open.",
-      "observation": "The word theoretically cannot by itself vindicate a generalization about norms. Failing to think of the cellar does not settle ignorance. The account of where a witness stood can take the place of his assurance. The overlooked time word can defeat a casual impossibility claim.",
+      "observation": "The word theoretically cannot by itself vindicate a generalization about norms. Failing to think of the cellar does not settle ignorance. The account of where a witness stood can take the place of his assurance. An hour asleep defeats the casual impossibility claim about lunch. In the moon case he refuses to make the corresponding concession. In §663 a right to the assurance can coexist with error.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Remove exactly the difficulty the speaker has met. Preserve the next one or admit that this is enough."
@@ -2461,8 +2461,8 @@
           "heading": "Which mistake are we eliminating"
         },
         {
-          "locator": "§659",
-          "speaker": "immediate counterexample to the impossibility of a mistake",
+          "locator": "§§659–663",
+          "speaker": "immediate counterexample, then refusal of a second doubt in 1951",
           "heading": "After lunch"
         },
         {

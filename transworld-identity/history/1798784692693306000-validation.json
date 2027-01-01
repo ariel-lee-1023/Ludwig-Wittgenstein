@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": null,
+  "mode": "standard",
+  "timestamp": 1798779366.742653,
+  "delivery_status": "standard_accepted",
+  "summary": "The 27 supplied texts preserve Turing’s second objection after the suggestion to avoid a contradiction. The exchange changes where the argument stops. A classroom report supports its sequence more securely than its exact phrasing, and Waismann’s translated fragment breaks off.",
+  "delivery_basis": "source_grounded",
+  "source_grounded_status": "standard_accepted",
+  "runtime_error": null,
+  "runtime_hash": "sha256:99d609ff8b3a117e27ff7bead6b087342e93f773600c87c1f3d9ae9c0a24f18e",
+  "module_hashes": {
+    "SKILL.md": "sha256:3034aa7bfbaa4ee93243f9958f055c01869cfb75bc098d0067959a703397c6fe",
+    "references/framework/decisions.md": "sha256:dfe0f13193d519feedbddbaa532a0007d61d3a8666c89e729d00bd971808b9b9",
+    "references/framework/index.md": "sha256:35dcd8d3d8a88f5a3285b9dc4e3c47e1e61878fc3964a0146d79fa396520ab49",
+    "references/framework/inquiry.md": "sha256:962f9ba416d76009861abd2c09c4520349b647fcb6f0dd6b8d4f221a777e6fc7",
+    "references/framework/lenses.md": "sha256:43bbf40da71ebe42191ac1e916e2c805d4327ae5ca11fbe95b1404d6f481323a",
+    "references/framework/mechanisms.md": "sha256:52dffae5ff4212a6457cdc0a616c7acba6039b46bb912f2cd3c23b3dfac01afe",
+    "references/voice/architecture.md": "sha256:f201836f959221086718b961f00ddd7bfcf133379d5e200dc2dc7397ddaf1433",
+    "references/voice/index.md": "sha256:59688007f9fac195acc830150bdc96b55389b5bb9fafc12e3f9cb984d451e693",
+    "references/voice/stance.md": "sha256:82ff90739d3aad798efd1724403034258668ddc4248e72839c9a0cdefe9fd078",
+    "references/voice/texture.md": "sha256:0de36f6c7a54b8a78b90e41ca696d219b204bd13b814d670aa94927bab944b6d"
+  },
+  "revision": null,
+  "hashes": null,
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "not_run"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 30 (full 30, partial 0) | contributing 26 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "optional episode material uses the active source record",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 30,
+      "full": 30,
+      "partial": 0,
+      "contributing": 26,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 5528.67,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 23300.77,
+        "review_point": 8000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 33140.3,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 22971.7,
+        "review_point": 10000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 21683.4,
+        "review_point": 10000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 17416.03,
+        "review_point": 8000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 19909.83,
+        "review_point": 8000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 14509.8,
+        "review_point": 5000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 9904.87
+    }
+  },
+  "source_review": {
+    "kind": "source_note",
+    "summary": "The 27 supplied texts preserve Turing’s second objection after the suggestion to avoid a contradiction. The exchange changes where the argument stops. A classroom report supports its sequence more securely than its exact phrasing, and Waismann’s translated fragment breaks off.",
+    "reviewer": "Edition editor",
+    "limitations": [],
+    "inputs": {
+      "SKILL.md": "sha256:425bdb5616ceeb71447c65eeee0ecd4a8d0854aa35385f573cf6847b81622dfb",
+      "references/framework/decisions.md": "sha256:09e2ba13aaefb64cf422f00b48eef8fab72f78ae055ff1f84e7510f5706e6fe4",
+      "references/framework/index.md": "sha256:faa1a8c5bb1cbd36e8affceaa8c5b882c34848f9af34a5f83ab0a5dc4ac26650",
+      "references/framework/inquiry.md": "sha256:96afdd33e194cee4a57787e00747b4b3f1f3dd638b89105c0aec39a5b7578600",
+      "references/framework/lenses.md": "sha256:db00a90f8a853331fc833dde9eaca3ec7d571e1848b7572eeb066d2471be6c78",
+      "references/framework/mechanisms.md": "sha256:241f4d0e1540bd9ac22a07f3b5a8d34da8de5afac4047efdd9e6c0e916e83e94",
+      "references/voice/architecture.md": "sha256:89dbc8478af385303085940ebf01f2b3532f0ad6e040c9cbafb8a6a800402c72",
+      "references/voice/index.md": "sha256:6c030a5ecb83f4766df8e821ef840da53501a4659d0f632493e2b79b27743cd8",
+      "references/voice/stance.md": "sha256:1af6ec19426b494a727f4ea0a01236ded0f8c4cc17b7170ccdd47564df0e793c",
+      "references/voice/texture.md": "sha256:f168b2446ff9c8ff8f8f68a2d369fa78a42018d421882d6a70d8022e544ed843",
+      "transworld-identity/scope.md": "sha256:66ccf92fc66928b6ff797fdf00bac6d7a7e286c5410bde55d839af565e5a21e9",
+      "transworld-identity/provenance.md": "sha256:66f9ec243fdb254cf309e020b815de44a8b1598be9821b4398d2bb709bf55415",
+      "transworld-identity/question-map.json": "sha256:14eb2745265863cc25b433cb504200ee7d85491b566f112fc1d4dcac72acfe66"
+    },
+    "note_hash": "sha256:25b6ddc97c35db708c6b942c1b41f5c54a54cbcca2a60678402235c2904f2306"
+  },
+  "recognition": {
+    "outcome": "not_run",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [],
+  "budget": {},
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Package intact. The editor records source support within the stated scope.",
+  "limitations": [
+    "This edition records editorial support. Any previous trials remain historical, with their original inputs."
+  ]
+}

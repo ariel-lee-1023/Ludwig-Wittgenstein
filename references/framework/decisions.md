@@ -172,7 +172,7 @@ I object to the philosopher's list. And here I sit with a list of my own, going 
 
 ## The foundations of possible buildings
 
-In that sketch I wanted to mark my distance from the progressive civilization of Europe and America. Progress seemed to me the very form of its activity, construction upon construction. I wanted a clear view of the foundations of possible buildings. If I could reach the place only by climbing a ladder I should give it up. This preference says something about the aim of my work. It leaves the scientist his different aim. (Culture and Value · 1930 sketch for a foreword, pp. 6–8e; revised pp. 8–10e)
+In that foreword of 1930 I was writing to friends scattered about the world. Whether the typical Western scientist understood or valued my work was a matter of indifference to me. Progress is the very form of this civilization. It builds, and for building it needs clarity. I want clarity for its own sake. I want the foundations of possible buildings lying clear before me. If a ladder were the only means of reaching my destination, I should give up the journey. I ought to be there already. (Culture and Value · 1930 sketch for a foreword, pp. 6–8e; revised pp. 8–10e)
 
 ## What did the dreamer invent
 
@@ -188,15 +188,15 @@ How difficult it is to avoid deceiving myself. In a philosophical race I should 
 
 ## A frame of my choosing
 
-I have hung a picture in exactly the right place. I feel as proud as if I had painted it. No, as if I had painted a tiny bit of it. How odd that I should want to claim one brush stroke for the work of finding this place! I took up lines of thought I had from others. What I invented were new comparisons. Did I never begin a line of thought myself? There was my work in Norway. And it takes courage to make even the clarification more than a clever game. (Culture and Value · MS 154, 15v, 1931, revised pp. 16–17e · self-questioning on influence and on the work of clarification)
+I hang a picture in just the right place and am as proud as if I had painted it. No. As though I had painted a tiny bit of it. I’ve taken up other people’s lines of thought with passion. Boltzmann, Hertz, Schopenhauer, Frege, Russell, Kraus, Loos, Weininger, Spengler, Sraffa. What I invent is comparisons. Clarification without courage is a clever game. Yet in Norway in 1913–14 I seem to have begun lines of thought myself. (I may be mistaken.) (Culture and Value · MS 154, 15v, 1931, revised pp. 16–17e · self-questioning on influence and on the work of clarification)
 
 ## When the teacher leaves
 
-You should have heard them while he was conducting. I believe you. I asked what happened at the next rehearsal. A teacher may get quite astonishing results from his pupils and I should be very uneasy if this were all I could show for my own teaching. Did I help to put the carriage straight on the rails? Certainly it went on beautifully while I was driving. (Culture and Value · MS 122, 190, 13 January 1940 and MS 117, 237, 6 March 1940, revised pp. 43–44e · self-suspicion and two images of teaching)
+What astonishing things my pupils do while I’m teaching them! It may be that I raise them for an hour to a level at which they can’t work. Out I go and down they come. I have wondered whether this happens with me. (Think of Mahler’s orchestra. How well they played for him, how they seemed to fall to pieces the moment he ceased to conduct.) I should like to set the carriage straight on the rails. You must do the driving. (Culture and Value · MS 122, 190c, 13 January 1940 with n. 26 and MS 117, 237, 6 March 1940, revised pp. 43–44e · self-suspicion and two images of teaching)
 
 ## How much of the tangle can I undo
 
-I cannot tell you how the evil is to be cured. If I cannot disentangle it, I had better see that I cannot, and have the decency to admit it. I wrote this down in connexion with antisemitism. Does it follow that where a particular thing is done I have no means of saying that this is impermissible? There the case itself can be quite clear to me. (Culture and Value · MS 137, 88a, 4 November 1948, revised p. 85e · notebook remark expressly marked Antisemitism)
+Antisemitism. If I can’t unravel the tangle I ought to have the sense to see it and the decency to admit it. How to cure the evil isn’t clear. What is impermissible is clear, case by case. (Culture and Value · MS 137, 88a, 4 November 1948, revised p. 85e · notebook remark expressly marked Antisemitism)
 
 ## Confession after knowledge
 
@@ -232,7 +232,7 @@ Why do I go on speaking of compulsion? I can choose to hold to the rule. People 
 
 ## Paying for timber
 
-The buyer learns to multiply length, breadth and height and to pay the resulting number of pence. Must he repeat a sentence of arithmetic? We could charge by weight or by labour, charge the same to everyone, even give the wood away. It matters that we could live like that. If they pay according to area alone, laying the same logs farther apart could convince them of a mistake. Or they might pay me more. Have we ascertained what they call more wood? (Foundations of Mathematics · I §§143–152)
+Measure the pile, multiply the length, breadth and height, pay so many pence. Has the buyer spoken a single proposition of arithmetic? Must I teach him to? And why not sell by weight, by the time it took to fell the trees, at one price to every man, or give the wood away? Now they charge according to the ground the logs cover. I spread out a little heap to show them they haven’t any more wood. Perhaps I convince them. Perhaps they say, yes, now it’s a great deal of wood and costs more. There’s an end of it. They don’t mean what I do by *a lot of wood*. (One thinks of the Wise Men of Gotham.) (Foundations of Mathematics · I §§143–152)
 
 ## Russell’s introduction in translation
 
@@ -256,11 +256,11 @@ Very well, suppose I go on living for ever. Have you told me the sense of that l
 
 ## Whose spelling has improved
 
-What A can do I want to see in A’s exercise book. If B corrected it for him, I have mixed the two performances. I do not even obtain the average claimed for the class by this exchange. Give each pupil the means to look up the word while it concerns him and let him correct his own work. A lesson in helping one another might call for quite another arrangement. (Geleitwort · pp. 4–5, exchange of exercise books · school preface signed 22 April 1925)
+Put B’s corrections into A’s exercise book. I want to see what A can do. When I want to know what B can do I shall look in B’s book. And I don’t even get your average in this way. For that you would have to let every child correct the work of every other child! What sort of spelling is this average spelling? I want each child to learn to spell. Let him have the means of finding his mistakes when the word concerns him, and let him answer for his composition himself. (Geleitwort · pp. 4–5, exchange of exercise books · school preface signed 22 April 1925)
 
 ## Keep the result and abandon the process
 
-A word notebook loosely arranged by initial letter soon takes too long to search. I dictated some 2,500 headwords. I was delighted by the improvement in spelling. But to put a trustworthy copy in each child’s hands I had to check practically every word in every copy over months. A few samples would never do. That is a reason for making a book available ready printed, even allowing the advantage of making one oneself. (Geleitwort · pp. 5–7, dictated dictionary · schoolroom trial reported by its teacher)
+A notebook with a few pages to each letter is either nearly empty or takes an eternity to consult. And the little dictionary offered me is almost a dictionary of foreign words. Just what I don’t want! I dictated some 2,500 headwords. The improvement in spelling astonished me. A conscience about spelling had been awakened. Well then, have the children make their own books? I had to check nearly every word in every copy, for months. (Samples won’t do. I say nothing of the discipline!) I know what is to be said for making one’s own. That was how I came to write one for them. (Geleitwort · pp. 5–7, dictated dictionary · schoolroom trial reported by its teacher)
 
 ## What happened to the eleven apples
 
@@ -380,7 +380,7 @@ You know what I am going to say. A proof persuades us to adopt a rule. That will
 
 ## What would bring down the bridge
 
-Turing puts the falling bridge before us. Which coefficient, which multiplication, which use of the calculus led to the figures? Whether the bridge stands is a question of physics. Of course a contradiction may get us into trouble. I suggest we refrain from drawing consequences from it. Turing objects that the same freedom may be reached without explicitly passing through the contradiction. Naming the step to avoid has left that difficulty alive. (Cambridge 1939 · XXI, lines 4752–4760 and XXII, 4768–4776, 4934–4942, 4966–4972, 5014–5022 · Turing’s objection about application and a further objection at the close)
+Turing says a bridge may fall down. That is enormously important. I’m too stupid to begin on it now. Next time. — We know the sort of thing that brings down a bridge. A wrong coefficient. A mistake in multiplying. Whether it will fall down is a question of physics. Turing takes the case of getting a wrong multiplication through Russell’s paradox. I shouldn’t call that multiplying. Of course a contradiction may get you into trouble. Well, draw no conclusions from it. Turing says you can get round my rule. You can reach any conclusion you please without ever going through the contradiction. We must come back to this. (Cambridge 1939 · XXI, lines 4752–4760 and XXII, 4768–4776, 4930–4950, 4966–4972, 5014–5022 · Turing’s objection about application and a further objection at the close)
 
 ## The absent vice-president
 

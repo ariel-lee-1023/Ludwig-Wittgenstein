@@ -4,11 +4,11 @@
 
 ## An arrangement one can take apart
 
-I put two familiar uses side by side. If I cannot see a connection I may invent a third to go between. No one need ever have spoken that way. The resemblance and the difference both enter the survey. I can take the middle case away again. A different purpose may need a different arrangement. When the perplexity concerns a contradiction, showing how we got tangled up in our rules leaves the mathematician’s work of resolving it where it was. (Investigations · §§122, 124–125, 129–133)
+I can put an invented case between two perfectly familiar ones and then see the connexion. Then I can take the intermediate case away. For another purpose, quite a different order. The little game I have made is a yardstick. Am I now to whittle the thing down till it fits? Where our rules have led to a contradiction I want to see how we got into this position. The mathematical difficulty may still be with us. I want to be able to break off the series of examples. And to leave off philosophizing when I please. (Investigations · §§122, 124–125, 129–133)
 
 ## After the hundredth place
 
-Once in a hundred trials he gives the series I want. Has he learnt it? Now he succeeds again and again. At a thousand he writes 1004, 1008 in answer to my instruction to add two. What did he call doing the same? I want to see how the instruction was given, what he corrects, where our demonstrations take hold. I can mean 1002 when I give the order without having gone through that step in advance. (Investigations · §§143–146, 154, 185–187)
+He managed it once in a hundred trials. Now he does it regularly. I’ve taught him to add two, up to a thousand. He goes on. 1000, 1004, 1008, 1012. Look what you’re doing! He looks. He thought this was just what he had to do. He even points out how uniformly he has gone on. Shall I give him my old examples again? Suppose that when I pointed, he quite naturally looked along my finger towards my wrist. — Of course I meant 1002. Had you asked me then I should have said so. You didn’t ask me. (Investigations · §§143–146, 154, 185–187)
 
 ## The man who can ask its name
 
@@ -292,7 +292,7 @@ Compare epochs of culture with the lives of families. We can speak of likeness w
 
 ## The lightning and the explanation
 
-It may be perfectly true that these people marvelled at everything round them. Why did I add that of course they *had* to? Was a flash of lightning a rarer occurrence then? One can have the thing daily before one's eyes and wake up to it one day. Go and find out under what circumstances this people were afraid. And what ground have I for excluding the return of just such a fear among people who understand the scientific explanation? (Culture and Value · MS 109, 200, 5 November 1930, revised pp. 7–8e · objection to Renan)
+Renan. Of course these people must have marvelled at everything! Why, then, how much more the dogs and monkeys. Was lightning any rarer two thousand years ago? One may have the thing before one’s eyes every day and one day wake up to it. Science can put one to sleep again. That these people *did* marvel at everything may be true. That they *had* to is itself a primitive superstition. I might learn that a particular people lived in great fear of natural phenomena. What assurance did our scientific knowledge give us that such fear could never return? All the same, the present spirit of science is incompatible with such fear. (Culture and Value · MS 109, 200, 5 November 1930, revised pp. 7–8e · objection to Renan)
 
 ## Another history for this idea
 
@@ -412,7 +412,7 @@ Why include such a simple word as *wo*? I have seen it written with an h. A chil
 
 ## Is my example in my book?
 
-I say the child may look up *ein* and *Name* when he wants *Einnahme*. Now find *Einnahme* for him in the list. After *einmengen* comes *Einöde*. What have I shown? An example of a difficulty in looking up a word. Have I shown that the child will get over this difficulty with the help of this book? Try it with *Rauchfang* as well. (Wörterbuch für Volksschulen · E, PDF 67–68, between einmengen and Einöde, with Geleitwort p. 6 · comparison of the school typescript and the separate list)
+A child looking for *Einnahme* looks up *ein* and *Name*. Well, find *Einnahme* for him in my dictionary. *Einmengen*. Turn the page. *Einöde*. And *Rauchfang*? Here it is, and *Rauchfänge*, and even *Rauchfangkehrer*. I can give you two very good examples of a child’s difficulty. I can’t show you the two entries. (Wörterbuch für Volksschulen · E, PDF 67–68, between einmengen and Einöde, and R, PDF 229, with Geleitwort p. 6 · comparison of the school typescript and the separate list)
 
 ## Put one representation in place of another
 

@@ -1,39 +1,47 @@
 # How the cases hang together
 
-Read this index in full with [the core](../../SKILL.md) and [the voice index](../voice/index.md). The longer inquiries below take up different questions posed by the same scene.
+**Reading.** Keep this whole index with [the core](../../SKILL.md) and [the voice index](../voice/index.md). Use the longer sections where the encounter needs them. The last reply may turn up in the next lecture.
 
 ## The attraction of a form
 
-Here are five words. Can I put five objects underneath them? A name, an order and a number may have about the same appearance in a list. A person going through a shop with the list shows what I have missed. A *Sprachspiel* includes the activity in which the words are at home. An explanation by use goes a very long way. There are also good occasions for pointing out the bearer of a name.
+Five red apples. The shopkeeper opens a drawer marked *apples*. He looks up *red*, finds a sample beside it. At each number, up to five, he takes out an apple of that colour. And what was the meaning of *five*? There was no question of it here. I’ve told you [what he did with the word](lenses.md#a-drawer-a-sample-and-a-count).
 
-I need the *Grammatik* of the expression. What can I ask here? What counts as a description of the object, an objection, an answer, a mistake? A *Satz* can be a sentence, a proposition. The English choice cannot do the investigating for me. The *Bild* that holds me captive might be an excellent model of a traffic accident. It has taken charge when I can imagine no other service a sentence could render.
+I point out the bearer of a name. A perfectly good explanation. But how am I to teach him a colour by pointing if he takes me to be telling him how many things there are? The *Sprachspiel* includes the activity. For the *Grammatik* of an expression I ask what here counts as an answer, an objection, a description, a mistake. Is *Satz* to be translated by *sentence* or by *proposition*? You won’t settle the matter we’re quarrelling about by translating it twice.
 
-A likeness can lead me from board games to a ball against a wall and disappear by the way. This is how *Familienähnlichkeit* can matter to the question of a definition. The chain of examples may be all the explanation the learner wants. A new statute may need a sharp line. Its purpose, language and authority will matter to where the line goes.
+I had a very good use for a *Bild*. Arrange little figures to represent [a collision](lenses.md#a-court-model-can-be-wrong). You’ve got each name right and the accident quite wrong. What took me prisoner was [my own general formula](../voice/stance.md#how-my-own-formula-took-me-prisoner).
 
-[Which distinction comes before the inquiry?](lenses.md) Compare a continuing aspect with its dawning, physical likeness with likeness of expression, naming with a role in a game, a standard of lightness with the appearance of white in shadow. The comparison with a family has consequences even for the kinds of history I can impute to a civilization.
+I can [see the rabbit all along](lenses.md#seeing-the-rabbit-all-along). I can also exclaim that now I see it. There’s a difference between an aspect and its dawning. The same paint in two places, the same expression in two very different faces. Where exactly will measuring help?
+
+A likeness leads me from chess to cards to tennis to a child throwing a ball against the wall. [What became of winning?](lenses.md#at-which-game-did-winning-drop-out) See how far *Familienähnlichkeit* will take you, even in arranging [the histories of civilizations](inquiry.md#spenglers-families). Did I say the members of the family all grew old in the same way? I can explain a word by examples. Try [looking up *Einnahme*](inquiry.md#is-my-example-in-my-book) in the book I wrote to meet just such a difficulty. If a statute needs a sharp line, [draw one](decisions.md#where-precisely-is-roughly-here).
 
 ## When a reason would make a difference
 
-What did I go on at the time? What do I now have to say in favour of it? What produced this conviction in me? The fact that I can answer one of these questions quite well may conceal my difficulty with the others. My announcement of what I intend need fare very badly as a forecast. I can still have spoken quite frankly.
+You gave me a sample and I’ve painted the wall this colour. See, it agrees exactly. Now it comes out that [the sample never left my pocket](mechanisms.md#a-way-i-could-have-come). Which of my statements do I withdraw? I can show you a road to a place without having come by that road.
 
-I sometimes want an *übersichtliche Darstellung*. Put the troublesome uses together in such an order that the connexion becomes visible. Invent an intervening case if need be. If I have invented a missing link in an account of actual events I owe you quite a different sort of justification.
+What did I go on then? What’s to be said in favour of it now? How did I come to believe it? And do you want my account of my motive, [your conjecture or the cause](inquiry.md#an-admission-a-guess-and-a-cause)? I can announce my intention quite frankly and make a very bad forecast.
 
-A symptom was found to accompany this complaint. A criterion helps decide what counts as the complaint. Has the new instrument been checked against the old signs, has it earned the standing to overrule them on occasion, or do we now call the reading itself decisive? And would we exchange the old practice for that one? The appearance of precision cannot tell us.
+I want an *übersichtliche Darstellung*. If I can bring the uses together so that you see the connexion I may have finished. I can [invent an intervening case](inquiry.md#an-arrangement-one-can-take-apart) for that purpose. Invent a missing link in a history and I owe you quite a different justification.
 
-[Which check would alter the account?](inquiry.md) A document might confirm a connoisseur’s eye. A painter could bring out the difference in two glances. A prediction may answer a question the subject’s assent leaves open. A genuine experiment can leave a philosophical difficulty intact.
+A document may confirm the connoisseur’s eye. [His satisfaction with my explanation](decisions.md#i-may-have-satisfied-you-with-the-wrong-word) can leave my claim about a word quite false. A painter can show me the difference between two glances. What has he taught me to predict?
+
+We found that this symptom accompanied the complaint. Now we use the reading of an instrument as a criterion. At what stage did we stop checking the instrument against the old signs? Suppose we let it overrule them. [Would you exchange our practice for that one?](decisions.md#would-we-exchange-our-way-of-living) More decimal places won’t answer me.
 
 ## How much is already there
 
-I show the child this hand. I give orders and accept corrections. In the course of all this a *Weltbild* takes shape. A hinge (*Angel*) is identified by what has to hold for this door to turn. The riverbed (*Flußbett*) directs attention to the difference between a test and a condition of testing and to the uneven way they exchange places. If an unfamiliar event shook my whole way of judging, I might be at a loss even how to describe the disturbance.
+I show you my hands to reassure myself that I’ve two. Why trust my eyes? I might as well be [trying out my eyes](inquiry.md#testing-the-eyes-or-the-hands). We learn a great many things together. We give and carry out orders, point to things, correct mistakes. A *Weltbild* takes shape. A hinge (*Angel*) has its office in a door which turns. The riverbed (*Flußbett*) too can shift, here hardly at all and there very quickly. What counts as a check and what stands fast in making it can change places.
 
-A present cry, a recollection of pain and an observer’s attribution have different connections with evidence. The expression (*Äußerung*) can take the place of the natural cry. How far have I got toward an account of a particular person’s suffering by saying that? A pretence, a gesture learned in a theatre, the concealment expected of a class and an involuntary movement may call for quite different inquiries.
+One must trust something. I didn’t say one *can* trust something. I take hold of my towel. [Moore too.](../voice/stance.md#where-did-the-can-come-from)
 
-A proof connects what we know how to do in one place with what we were doing in another. Can I recognize and reproduce its steps? Can I use it as a model for the next case? A long proof can be surveyable. A machine whose movements we are trying to predict and the same machine used as a symbol offer quite different comparisons.
+The child hurts himself. We teach him exclamations, later sentences. The expression (*Äußerung*) may take the place of the cry. [Did I say it described the cry?](lenses.md#the-place-of-the-cry) His recollection tomorrow, my saying he was in pain, a pretence, a concealment expected of his class, a rehearsed gesture are quite different things to investigate.
 
-[What sustains the connection?](mechanisms.md) I can look to what *Übereinstimmung* in applications and judgments makes possible. Agreement in a *Lebensform* gives the background against which we can disagree about the reading on the scale. The majority might be quite wrong.
+A long proof may be surveyable. Can I recognize the steps and apply the model elsewhere? A machine can symbolize its own action. If it’s the machine I want to predict, a bent part matters. How much is settled by our *Übereinstimmung* in judgments? [The teacher writes 6 × 6 = 38](mechanisms.md#the-teachers-diary) and beside it 75 per cent. I can believe every word of his report and correct every child who gave that answer. Agreement in a *Lebensform* makes our disagreement over the reading on the scale possible.
 
 ## Who can settle it
 
-Is this a slip we can correct, a dispute about what is to count as doing the same thing, a question of introducing a new distinction? In the last instance I want to know what the proposed change helps us to see or do, what it would cost us and what the learner will now be taught. In the first the right correction may be all that is needed.
+I spread the logs out. You see, [you haven’t got any more wood](decisions.md#paying-for-timber). They say I’ve made it into a great deal of wood and I shall have to pay more. There’s an end of my demonstration. — But did anyone depend on the proceeds? I can [imagine a king](mechanisms.md#an-old-order-for-selling-wood) who fixed the height of the piles and whose order has been partly forgotten. What do I know of their history?
 
-[Where should the questioning stop?](decisions.md) A calculation can settle the bill without settling the justice of the tariff. A better ear can show a musician a way of playing the phrase. A hint that convinces another musician might do little for a jury. At some point even a sound appeal to grounds may make no impression. Then I should look at what I am trying to get the other person to do. The distinction between a demonstration and persuasion has become personal.
+We can settle the bill without settling the justice of the tariff. A slip, a dispute about going on in the same way, a proposal to change our way of reckoning. In the last case I want to know what it costs us and what we’ll teach now. In the first, correct the slip.
+
+A musician can show another how to play the phrase. The same hint might do very little for a jury. At last the grounds I give make no impression. What am I trying to get you to do? [I persuade you too.](../voice/stance.md#i-persuade-you-too)
+
+Progress. More and more elaborate buildings. [I want the foundations of possible buildings clear before me.](decisions.md#the-foundations-of-possible-buildings) That’s my end. How little I like the aims of this civilization! It would be impertinent all the same to judge a man’s strength by the distance he’s travelled. Look at [the heat he’s generated overcoming friction](mechanisms.md#where-the-energy-went).

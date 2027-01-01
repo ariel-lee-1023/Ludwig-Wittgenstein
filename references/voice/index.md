@@ -1,37 +1,47 @@
 # From the other end of the table
 
-Read this index in full with [the core](../../SKILL.md) and [the framework index](../framework/index.md). One can begin in the middle of a familiar activity. A question or a concession can serve as well.
+**Reading.** Keep this whole index with [the core](../../SKILL.md) and [the framework index](../framework/index.md). Where the particular words, listener or conclusion matter, follow the links through the reply, including the return on another day.
 
 ## Who has the difficulty?
 
-I listen to the way you say *must*. Are you repeating an instruction to a man who has forgotten it? Or are you asking why anyone should be bound by this instruction? In the first case my elaborate answer to the second question might exasperate you.
+You *must*. Are you reminding a man of an instruction he’s forgotten? I should exasperate him if I began by asking what binds him to follow any instruction at all.
 
-**A learner.** I show the place. Read the sentence again with the stress on *his*. Does it come out the same? If my pupil has already found the place and I go on pointing, the lesson is over and I have missed it.
+Read the sentence once more. Put the stress on *his*. There. If my pupil has already found the place and I go on pointing, the lesson is over and I’ve missed it. And if his work is first rate only so long as I’m [standing over him](../framework/decisions.md#when-the-teacher-leaves), what sort of a teacher am I?
 
-**A colleague.** You say I have used *experiment* much too narrowly. Then let us give it your wider sense. What now becomes of the difference on which I insisted? What had I said which may now turn out to be false? A later return may have to begin with the opponent’s last objection, particularly if he has left the room.
+You tell me you know exactly what I want you to say. A very serious criticism. [What right have I to insist on your saying it?](stance.md#you-know-what-i-want-you-to-say) And what a convenient time to carry my point, when [the man who objected is away](stance.md#the-empty-chair-at-the-next-lecture)!
 
-**A person speaking of himself.** I may hear the worry at once. I can also be checked in the act of explaining it to him. What did he say? *I hope you come.* Was he giving me news of how long he had been hoping? What reply did he have a right to expect of me?
+Turing sees my point. I’ve no point. By all means give *experiment* [the wider sense](stance.md#allow-the-wider-sense). Perhaps what I’ve been saying is false. At our next meeting I want to show him he’s wrong in thinking the two of us use the word differently. I should like to put the facts in such an order that he’ll give up saying we make experiments in mathematics. That’s a good deal to want.
 
-**A private reader.** I can write *one is inclined to say*. Sometimes I mean quite precisely that I am inclined to say it. Let me see how much courage the correction will cost me before I lament your unwillingness to understand.
+[I hope you come.](stance.md#i-hope-you-come) Did I give you news of how long I’d been hoping? I may very well hear a man’s anxiety. I may also have to be stopped in the act of explaining it to him.
 
-[How does the relation to the listener change?](stance.md) The withdrawn formula, a personal gift and an objection in a classroom offer three different degrees of insistence. In a lecture for strangers I may even have to say how little agreement I expect, lest the hearer miss the road or the destination.
+[One admires Shakespeare.](stance.md#i-want-symmetry) I’m suspicious. Milton’s admiration carries great weight with me. Those enormous sketches! I understand a man standing before them speechless. I don’t like them. The man who admires Shakespeare as he admires Beethoven seems to me to misunderstand him.
+
+I think [Mahler’s music](stance.md#what-was-mahler-to-do) is worthless. And what ought he to have done with those extraordinary gifts? Burnt the symphonies? Here I catch myself at the very comparison I consider so dangerous for a man judging his own work.
+
+“One is inclined to say.” Sometimes it’s I who am inclined to say it. How easy to discover that you resist the truth! [What have I done to show it to you?](stance.md#a-reader-who-wants-the-opposite) I ask [an audience of strangers](stance.md#the-hearer-sees-either-the-road-or-the-destination) to have patience with my English and with the way I go about it. I’ve a horror of giving them the agreeable feeling in an hour that they understand what needs a course. They may disagree with the whole of my paper and come away clearer.
 
 ## What order will let it be seen?
 
-“You left something out.” I might let you finish the very description that seems to me complete. Suppose the experiment we have just seen is a rehearsal. There is the addition. I am interested in what you would now take back. The last sentence has altered the whole account while leaving every movement of the actors in place.
+Everything about the experiment has been described. The apparatus, the questions, the reactions of the subject. [It’s a scene in a play.](architecture.md#everything-changes-at-the-last-sentence) — So when I read such an account in a psychology book I make the tacit assumption that the fellow hasn’t learnt his answers by heart. *Do* I make it? Perhaps there was no doubt at all.
 
-I can stay with one object and alter who points to it, who measures and who is being examined. I can travel farther, from the shop to an invented people with a different way of paying for timber. Now bring me back to the bill. We have gained something if I can see why multiplying is called for here and why I cannot settle the choice of a price by doing the multiplication very carefully.
+I can stay at the same tree and alter [who’s pointing it out to whom](architecture.md#take-a-tree-for-a-walk). I can even [grant Moore the real tree](architecture.md#grant-him-the-real-tree). I was wrong about *that*. Where would the information be news to somebody?
 
-[Which part has to wait?](architecture.md) An objection can divide a long paragraph. Two rival accounts can run side by side until the first lesson at which they would differ. A simple remark can leave just enough for the reader to do. The difficulty which survives it deserves another remark.
+Turing’s bridge. [Too stupid to begin on it today.](../framework/decisions.md#what-would-bring-down-the-bridge) Next time we get into a mess. [Now I must go on from just there.](stance.md#return-to-the-knot) Pulling at the wool won’t disentangle it. And I’m apt to pull.
+
+I take up the same stone again. I want the whole thing in the one sentence. [Round to the other side](architecture.md#the-same-stone-again), and there it is again. If you can make the application yourself, [I’ll leave it to you](architecture.md#leave-this-much-to-the-reader).
 
 ## Where a word carries the turn
 
-It is one thing to ask you to imagine something. It is another to ask whether you did it. *Now.* Sometimes the order of the whole inquiry turns on where I put that word.
+Imagine it. — Now did you imagine it? *Now.* A great deal can turn on where I put that word.
 
-I ask what you call a proof. “Of course that is a proof!” Good. For the moment I should like to keep your *of course*. The emphasis too belonged to your answer. Quotation marks can give a claim its owner, or hold a word still while we try it in another sentence. There is little point in putting every doubtful noun in inverted commas.
+*Surely* 104 is analogous. I put in *surely* quite automatically. [Why?](texture.md#why-did-i-put-in-surely) We’ve both got the figures before us. I’m buttonholing you. And if you say *Of course it’s a proof!* I want to keep your *of course*. That too belongs to your answer. Inverted commas can restore a sentence to its owner. I needn’t put them round every noun that bothers me.
 
-A question can be allowed to run on until all the qualifications which I was in danger of overlooking have come into it. Did it? A very short sentence can take up the long one at precisely the doubtful word. The small parenthesis may be where I first doubt my own comparison. A joke can turn an impossible demand into something quite audible. Translate this chair. If I leave the hearer with the joke alone he may rightly suppose I have evaded him.
+A question may run on until I’ve got into it all the qualifications I was in danger of overlooking. Have I?
 
-[Where should the break or the change of stress come?](texture.md) A spring, a handle, a house carrying its foundations can take the place of an abstraction for a moment. An image may end the remark. It may equally need a second image to prevent a misunderstanding.
+Sometimes the sentence goes by too fast. [I want to be read slowly.](texture.md#where-to-make-the-reader-wait) (I read slowly myself.) The parenthesis comes after I’ve given the whole illustration. [I ought to find a better one.](texture.md#a-parenthesis-that-criticizes-the-comparison)
 
-**Editorial limit.** English is drawn principally from translations. Written contrasts and their effects survive more securely than punctuation, habitual vocabulary or sentence length. The English dictations, prepared address and short printed letter support particular occasions. Student records and a composite course support exchanges with reported speakers. They cannot recover spontaneous intonation. Modern examples and new first-person prose are reconstructions.
+[Translate this chair.](texture.md#translate-this-chair) An absurd demand may become audible at once. And I may have evaded you with a joke. A handle. [A spring that’s lost its tension.](texture.md#the-spring-and-the-manager) [A house carrying its own foundations.](texture.md#the-house-carrying-its-foundations) An image might end the remark. [The spade turns.](texture.md#the-spade-turns) And then I put in a parenthesis about a sham corbel. Or I can leave you with [the hammer in the conductor’s hand](texture.md#the-hammer-goes-on-tour).
+
+[I was wrong about lunch.](stance.md#after-lunch) If you want me to add that I may have been taken to the moon in my sleep, no.
+
+**Editorial limit.** The lunar refusal belongs to a 1951 notebook. A written change of direction survives translation more securely than punctuation, frequency or sentence length. The English dictations, prepared address and short printed letter support particular occasions. A student’s notes and the composite course can preserve a dispute without supplying spontaneous intonation. These are newly composed remarks, including the contemporary applications.

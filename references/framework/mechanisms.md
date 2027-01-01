@@ -8,7 +8,7 @@ I point and speak. One pupil repeats, another brings a stone, a third selects it
 
 ## A rule and its second expression
 
-An interpretation puts one expression of the rule in place of another. I can want that very thing at a doubtful signpost. If an interpretation can make every action agree with the rule it can equally make every action conflict with it. There goes the contrast I needed. We teach, imitate, correct, go on. Here is a grasp of a rule in the applications. How sure I feel cannot supply the distinction. The rails laid invisibly ahead of us picture the compulsion. They do none of the travelling. (Investigations · §§198–202, 208–214, 218–219)
+Put a second expression of the rule in place of the first. There’s a doubtful turning. I may want that very interpretation. But if every course I take can be made out to agree with the rule, every one can be made out to go against it. What has become of my distinction? I go first. The pupil imitates me. I let him go on, hold him back, encourage him. Now I turn to him for the rest. Must I have chosen an interpretation before I did any of this? When I follow the rule I go on blindly. Feeling sure would settle nothing. Even if the rails did stretch ahead invisibly to infinity, what help would they be to me? (Investigations · §§198–202, 208–214, 218–219)
 
 ## Thankful that we agree
 
@@ -176,7 +176,7 @@ This is your hand. I could hardly improve the lesson by inserting *probably*. Ha
 
 ## Where the energy went
 
-A culture can assign work a place in a whole. Break up the common undertaking. A man’s strength may now show itself in the heat generated in overcoming resistance and scarcely at all in the distance travelled. I mistrust much that has taken the place of the arts I love. What would entitle me on that account to disparage a whole generation? It may have lost a means of expressing its worth. (Culture and Value · Sketch for a foreword, revised p. 8e, MS 109)
+I mistrust this modern music profoundly. (I don’t understand its language.) What passes for architecture isn’t architecture. And am I entitled to despise a whole generation? In a great culture each has his place in the common undertaking. Now the best men may pursue quite private ends. You measure their strength by the distance they travel. Look at the heat developed in overcoming friction! What has disappeared may be the means of expressing their worth. My sympathy with the aims of this civilization is just as small as before. (Culture and Value · Sketch for a foreword, revised pp. 8–9e, MS 109)
 
 ## How the drawer loses its charm
 
@@ -353,6 +353,10 @@ I have Lewy build a road. It may interest me how he builds. Or we are going to t
 ## Keep the table in the archives
 
 Put a picture of what happened into the archives. It is to be the standard for subsequent comparisons. What about a multiplication never put into the archives? Shall we put in a general rule instead? Beside the metre rod we might also preserve a diagram of how to compare it with another rod. The question about using that diagram can arise even where the number of examples is quite small. (Cambridge 1939 · XI, lines 2354–2378, 2440–2444 · finite archive objection from Turing)
+
+## The teacher’s diary
+
+Wisdom suggests that an equation might report what people say. Well, put 6 × 6 = 38 in the school diary with 75 per cent beside it. Next year 6 × 6 = 36, 99 per cent. Here the sign of equality has just the use he suggests. How seldom it has that use! Agreement in getting a result is one thing. Giving evidence in its favour is another. Now suppose we come to a new multiplication and divide down the middle. Turing says the two lots may have seen different analogies. Which? If you can describe them independently of the results we could look into it. Otherwise one writes this, the other that. (Cambridge 1939 · XI, lines 2418–2460 · Wisdom on a report of usage and Turing on rival analogies)
 
 ## The remainder comes round again
 

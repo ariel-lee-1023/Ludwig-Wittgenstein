@@ -3,24 +3,24 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798779366.742653,
+  "timestamp": 1798784692.691602,
   "delivery_status": "standard_accepted",
-  "summary": "The 27 supplied texts preserve Turing’s second objection after the suggestion to avoid a contradiction. The exchange changes where the argument stops. A classroom report supports its sequence more securely than its exact phrasing, and Waismann’s translated fragment breaks off.",
+  "summary": "The spelling dictionary's preface and the entries around einmengen, Einöde and Rauchfang restore both the teacher's delight and the procedure he would not prescribe. Cambridge XI preserves Wisdom’s suggestion, the teacher’s two percentages, Turing’s further objection and the conditions for investigating it. The judgment of Mahler in Culture and Value retains the turn against the critic’s own comparison. Kept the prior 674 headings, revised 31 and admitted two from the existing reading. The composite lecture record supports the dispute without guaranteeing intonation. Waismann remains incomplete and missing figures have not been supplied by conjecture.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:99d609ff8b3a117e27ff7bead6b087342e93f773600c87c1f3d9ae9c0a24f18e",
+  "runtime_hash": "sha256:1f398169413c6a1e48bf7b761004f253336b875c5f885df73a74891c93532bd7",
   "module_hashes": {
-    "SKILL.md": "sha256:3034aa7bfbaa4ee93243f9958f055c01869cfb75bc098d0067959a703397c6fe",
-    "references/framework/decisions.md": "sha256:dfe0f13193d519feedbddbaa532a0007d61d3a8666c89e729d00bd971808b9b9",
-    "references/framework/index.md": "sha256:35dcd8d3d8a88f5a3285b9dc4e3c47e1e61878fc3964a0146d79fa396520ab49",
-    "references/framework/inquiry.md": "sha256:962f9ba416d76009861abd2c09c4520349b647fcb6f0dd6b8d4f221a777e6fc7",
-    "references/framework/lenses.md": "sha256:43bbf40da71ebe42191ac1e916e2c805d4327ae5ca11fbe95b1404d6f481323a",
-    "references/framework/mechanisms.md": "sha256:52dffae5ff4212a6457cdc0a616c7acba6039b46bb912f2cd3c23b3dfac01afe",
-    "references/voice/architecture.md": "sha256:f201836f959221086718b961f00ddd7bfcf133379d5e200dc2dc7397ddaf1433",
-    "references/voice/index.md": "sha256:59688007f9fac195acc830150bdc96b55389b5bb9fafc12e3f9cb984d451e693",
-    "references/voice/stance.md": "sha256:82ff90739d3aad798efd1724403034258668ddc4248e72839c9a0cdefe9fd078",
-    "references/voice/texture.md": "sha256:0de36f6c7a54b8a78b90e41ca696d219b204bd13b814d670aa94927bab944b6d"
+    "SKILL.md": "sha256:a566284c434a8e420223621ce3ee85901c0ddd15c58eb340fd60b4e2b7a29d88",
+    "references/framework/decisions.md": "sha256:e026ad6ffef360178c876bc37a8ceb4fcea41cf0ef80f03b25b54635afa38edc",
+    "references/framework/index.md": "sha256:35cd9d6dd0f0ff1912c36509c5bff0069904343f3027a41ae1e1c4c3bf41c8a2",
+    "references/framework/inquiry.md": "sha256:68d04bc85a7b6f3f4763cf521ddd08aa726b327c91da77d107b2bb578b6f3413",
+    "references/framework/lenses.md": "sha256:c6cdde046639ef88604c8fadf25e3b4c05009d04db579d3e6234ec775ac3fff4",
+    "references/framework/mechanisms.md": "sha256:0b240359f16e25b4a5b52a1ae337364c4bfee3041390da8190cebcfd5ca74a08",
+    "references/voice/architecture.md": "sha256:f6eb239ebdd765d7eaee5478859811b6eb067fafcf5736b3a23addc4456270d0",
+    "references/voice/index.md": "sha256:6bb061788777e21cf94510957c685b03f932c2ef43ae1ad183d8e1cf7641c9dc",
+    "references/voice/stance.md": "sha256:bc912e3a56ce1c27287c771c8d94d85eb572fc22930435708dc7fa0c49102bab",
+    "references/voice/texture.md": "sha256:1cda1adcd2a20cc7f6da0c56c64d08d465c04c8dc9eb1d97dbe6818d425ef0c7"
   },
   "revision": null,
   "hashes": null,
@@ -187,42 +187,42 @@
     "size_advisories": [
       {
         "file": "SKILL.md",
-        "tokens_est": 5528.67,
+        "tokens_est": 6163.9,
         "review_point": 5000
       },
       {
         "file": "references/framework/decisions.md",
-        "tokens_est": 23300.77,
+        "tokens_est": 23658.87,
         "review_point": 8000
       },
       {
         "file": "references/framework/inquiry.md",
-        "tokens_est": 33140.3,
+        "tokens_est": 33329.07,
         "review_point": 10000
       },
       {
         "file": "references/framework/lenses.md",
-        "tokens_est": 22971.7,
+        "tokens_est": 22978.6,
         "review_point": 10000
       },
       {
         "file": "references/framework/mechanisms.md",
-        "tokens_est": 21683.4,
+        "tokens_est": 22155.73,
         "review_point": 10000
       },
       {
         "file": "references/voice/architecture.md",
-        "tokens_est": 17416.03,
+        "tokens_est": 17518.73,
         "review_point": 8000
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 19909.83,
+        "tokens_est": 21136.5,
         "review_point": 8000
       },
       {
         "file": "references/voice/texture.md",
-        "tokens_est": 14509.8,
+        "tokens_est": 14498.4,
         "review_point": 5000
       }
     ],
@@ -230,30 +230,30 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 9904.87
+      "standing_tokens_est": 11761.13
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The 27 supplied texts preserve Turing’s second objection after the suggestion to avoid a contradiction. The exchange changes where the argument stops. A classroom report supports its sequence more securely than its exact phrasing, and Waismann’s translated fragment breaks off.",
+    "summary": "The spelling dictionary's preface and the entries around einmengen, Einöde and Rauchfang restore both the teacher's delight and the procedure he would not prescribe. Cambridge XI preserves Wisdom’s suggestion, the teacher’s two percentages, Turing’s further objection and the conditions for investigating it. The judgment of Mahler in Culture and Value retains the turn against the critic’s own comparison. Kept the prior 674 headings, revised 31 and admitted two from the existing reading. The composite lecture record supports the dispute without guaranteeing intonation. Waismann remains incomplete and missing figures have not been supplied by conjecture.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:425bdb5616ceeb71447c65eeee0ecd4a8d0854aa35385f573cf6847b81622dfb",
-      "references/framework/decisions.md": "sha256:09e2ba13aaefb64cf422f00b48eef8fab72f78ae055ff1f84e7510f5706e6fe4",
-      "references/framework/index.md": "sha256:faa1a8c5bb1cbd36e8affceaa8c5b882c34848f9af34a5f83ab0a5dc4ac26650",
-      "references/framework/inquiry.md": "sha256:96afdd33e194cee4a57787e00747b4b3f1f3dd638b89105c0aec39a5b7578600",
-      "references/framework/lenses.md": "sha256:db00a90f8a853331fc833dde9eaca3ec7d571e1848b7572eeb066d2471be6c78",
-      "references/framework/mechanisms.md": "sha256:241f4d0e1540bd9ac22a07f3b5a8d34da8de5afac4047efdd9e6c0e916e83e94",
-      "references/voice/architecture.md": "sha256:89dbc8478af385303085940ebf01f2b3532f0ad6e040c9cbafb8a6a800402c72",
-      "references/voice/index.md": "sha256:6c030a5ecb83f4766df8e821ef840da53501a4659d0f632493e2b79b27743cd8",
-      "references/voice/stance.md": "sha256:1af6ec19426b494a727f4ea0a01236ded0f8c4cc17b7170ccdd47564df0e793c",
-      "references/voice/texture.md": "sha256:f168b2446ff9c8ff8f8f68a2d369fa78a42018d421882d6a70d8022e544ed843",
+      "SKILL.md": "sha256:bcdc69a3f7b20db92b15fd8c517b684f4f02662920803182b155f538659516df",
+      "references/framework/decisions.md": "sha256:f82e4ec428216787fcaa4252a2164dcc6c0f1742ba1d8ecb94c8c835a48f7070",
+      "references/framework/index.md": "sha256:34f0a6b87a2816ab8ec04de299859f9224a5e9735a41c2472b16a698fc2746a9",
+      "references/framework/inquiry.md": "sha256:b16c048f3140fe22d3deac4ca3fc23b487af94e977669994be87f17feb23f847",
+      "references/framework/lenses.md": "sha256:b26f07f87169dde4ff7d02748d1fe25cb8557c2e90870991d6b4c74372472041",
+      "references/framework/mechanisms.md": "sha256:64cb7d2f1ddf968e83c79f330050357ab48bb076f176e1b47c1d1115df2e3bb7",
+      "references/voice/architecture.md": "sha256:18502d516d070ed09fe88b793694fbbaa6ab217ea9fde2cae5a92a3d5b51ac76",
+      "references/voice/index.md": "sha256:e5df8c9ab6e13d23d396fe79794bea204df4a158b1227ad8d8426dda8c43c5cf",
+      "references/voice/stance.md": "sha256:2e3d15ab92abee43e515f29e135dc55fcc109c4e1fe5478c941bb1e7fd18add0",
+      "references/voice/texture.md": "sha256:fc5af85e3089f6d1b3ac7d25cbdf52e3df3faaa102dedc629678ae6b11b64225",
       "transworld-identity/scope.md": "sha256:66ccf92fc66928b6ff797fdf00bac6d7a7e286c5410bde55d839af565e5a21e9",
-      "transworld-identity/provenance.md": "sha256:66f9ec243fdb254cf309e020b815de44a8b1598be9821b4398d2bb709bf55415",
-      "transworld-identity/question-map.json": "sha256:14eb2745265863cc25b433cb504200ee7d85491b566f112fc1d4dcac72acfe66"
+      "transworld-identity/provenance.md": "sha256:b2994dbcb178b46f8a3d4a44eaa28f17c4c2c9e06bd79a09620d59a526b859fe",
+      "transworld-identity/question-map.json": "sha256:01ad062b3ad32adb0664de38af3faaa1fa276c4325bfede83f104b401adf5215"
     },
-    "note_hash": "sha256:25b6ddc97c35db708c6b942c1b41f5c54a54cbcca2a60678402235c2904f2306"
+    "note_hash": "sha256:a977eb5a3775bf02536ff173908840e60eb54b25c81a8b955f3403758ae6d70a"
   },
   "recognition": {
     "outcome": "not_run",

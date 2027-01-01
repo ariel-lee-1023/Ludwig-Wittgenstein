@@ -28,7 +28,7 @@ Five o'clock on the sun. I can picture the clock to you very well. Now try a sim
 
 ## To whom am I saying how dreadful it is
 
-Of course there is a difference. What greater difference could there be? I should like to know whom I am telling that something frightful goes with this cry. I may be trying to bring home to you how badly he is suffering. In that case attend to him. It is quite another occasion when I use the same urgency to insist that a private object must do the work of explaining the word. (Investigations · §§296–299, 303–304)
+There’s something frightful that goes with that cry! To whom am I saying this? On what occasion? In a picture of a pot you can see the steam coming out. Must there be something boiling in the picture? — But surely I’ll admit there’s a difference between crying out in pain and doing the same thing without the pain. *Admit* it! What greater difference could there be? You say I’ve made the sensation into nothing. No. Nothing would do as well as a something of which nothing whatever could be said. (Investigations · §§296–299, 303–304)
 
 ## Whom do you comfort
 
@@ -132,7 +132,7 @@ Someone turns his hands this way and that and looks for mirrors. Have I understo
 
 ## Where did the can come from
 
-What can I rely on? What if even my memory of these words fails me? I want to say that in playing this game we must trust something. Read it again. I didn't say we must be able to trust something. I should have slipped in a guarantee at the very point where I meant to describe what we do. (On Certainty · §§496–509)
+What can I rely on? Suppose even my memory for these words fails me. I want to say that we can play a language-game only if we trust something. I didn’t say *can* trust something. Of course I know that’s a towel! I say it as directly as I take hold of the towel. Moore too. Is this knowing? I should call it sureness. But don’t I take hold of its name like that too? (On Certainty · §§496–511)
 
 ## When my own book is the example
 
@@ -160,7 +160,7 @@ Have I been doing Moore an injustice? I have never given a thought to there bein
 
 ## After lunch
 
-I have just eaten. You might think me a liar, you might think I had lost my wits, but mistaken? No. — That's wrong. Suppose I fell asleep straight after lunch and an hour has passed without my knowing it. It was *just* I hadn't attended to. I still want to distinguish the kinds of mistake. (On Certainty · §659 · immediate counterexample to the impossibility of a mistake)
+I’ve *just* had lunch. You might think I was lying or had gone out of my mind for a moment. But mistaken? There’s no sense in that. — That’s false. I might have gone to sleep straight after the meal and slept an hour without knowing it. It was *just* I missed. Still, I distinguish one kind of mistake from another. I can’t see how I could be mistaken about my name. And that I ought to allow for having been taken to the moon in my sleep is idiotic. I can be entitled to say I can’t be mistaken even when I’m wrong. (On Certainty · §§659–663 · immediate counterexample, then refusal of a second doubt in 1951)
 
 ## A reason offered across a division
 
@@ -180,15 +180,19 @@ Give thanks to the bees for their honey as to kindly people who have prepared it
 
 ## The outcry I welcomed
 
-They take fright at the bomb. I thought, if these people make such a fuss about the medicine, there must be something very wholesome in it. A childish thought, perhaps. What did I like? The prospect of an end to a kind of science I detested. What did I know of what would come after? That mankind should be running into a trap in its pursuit of knowledge seems to me quite conceivable. What has the quality of the people who object to a thing proved in its favour? (Culture and Value · MS 131, 66, 19 August 1946 and MS 133, 90, 7 January 1947 · a wartime aftermath and a later possibility)
+The outcry at the atom bomb almost persuaded me that somebody had discovered a really effective medicine. Would the philistines be making such a fuss if there weren’t something good in it? A childish thought, perhaps. What pleased me was the prospect of an end to that disgusting soap-suds science. What would follow its destruction? For the intellectuals speaking against making the bomb I had nothing but contempt. Even that didn’t prove we should welcome what they detested. And I could imagine mankind falling into a trap in the very pursuit of knowledge. (Culture and Value · MS 131, 66c, 19 August 1946 and MS 133, 90, 7 January 1947 · a wartime aftermath and a later possibility)
 
 ## I want symmetry
 
-I am suspicious of so much praise of Shakespeare. But Milton? I take his incorruptibility for granted. Suppose the very thing which seems wrong in one play has its place in a language created by the whole of them. A dream can have this extraordinary rightness. I want to find symmetry in the asymmetry. Someone shows me the immense freedom of the sketch. I can quite understand his standing there speechless. I still don't like it. (Culture and Value · MS 131, 46, 163, August 1946, MS 168, 1r, January 1949 and MS 174, 5r, 24 April 1950 or later · difficulty with Shakespeare)
+When I hear all these people praising Shakespeare I suspect a convention. I tell myself it can’t be that. Milton now. I take it for granted he was incorruptible. As similes go, Shakespeare’s are bad. Are they good all the same? I don’t know. Perhaps it’s the sound. Perhaps it takes all the plays to make the language in which they are right. Think of a dream, absurd in every particular and absolutely right. I can’t understand him. I want symmetry in all this asymmetry. These enormous sketches! I understand a man standing before them speechless. I don’t like them. And a man who admires Shakespeare as he admires Beethoven seems to me to misunderstand Shakespeare. (Culture and Value · MS 131, 46, 163, August 1946, MS 168, 1r, January 1949 and MS 174, 5r, 24 April 1950 or later · difficulty with Shakespeare)
+
+## What was Mahler to do
+
+I believe Mahler’s music is worthless. A whole succession of very rare gifts was needed to make this bad music. What ought he to have done? Written the symphonies and burnt them? Done violence to himself and left them unwritten? Written them and recognized their worthlessness? But how was he to recognize it? I can compare him with the great composers. He can tell himself he’s excellent in a quite different way. — It seems to me dangerous even to arrange for such a comparison of one’s work with the old masterpieces. Where conditions rule out a comparison as to kind, they rule one out as to value too. I keep making this very mistake myself. (Culture and Value · 1948, p. 67e, revised pp. 76–77e, passage on Mahler between MS 136, 107a and 110b · personal verdict and return upon one’s own comparison)
 
 ## Who won the argument
 
-You have reduced the fellow to silence. I grant you he did not know what he imagined he knew. And now? Shall we congratulate ourselves that neither of us knows anything? I could have had that agreeable result a great deal sooner. I was trying to understand something. Show me where his answer failed us. I dare say I should have made much the same answer. (Culture and Value · p. 56e and MS 133, 188, 27 February 1947, revised p. 64e · an objection to Socratic victory)
+Socrates has silenced the Sophist again. Was he right to silence him? I grant that the man didn’t know what he thought he knew. And what a triumph that is for Socrates! Is it? Or are we to be delighted that none of us knows anything? I don’t set out to understand something for the satisfaction of seeing that I still don’t understand it. (Culture and Value · p. 56e and MS 133, 188, 27 February 1947, revised p. 64e · an objection to Socratic victory)
 
 ## A reader who wants the opposite
 
@@ -196,7 +200,7 @@ Ought everyone to be able to understand what is important? I find something both
 
 ## The hearer sees either the road or the destination
 
-You may follow every step of mine and wonder where on earth I am going. Or you see the point at once and wonder how on earth I propose to reach it. I ask for patience with what has to be said between. You might disagree with the whole of it and yet have got clearer about your own thought. I should hate to give you in an hour the agreeable feeling of having understood what needs a course. (A Lecture on Ethics · pp. 3–4 · prepared public lecture, 1929–30)
+When your secretary asked me to read a paper I thought, of course I’ll do it. And then, I won’t misuse the occasion by lecturing on logic. For that you’d want a course. I could give you the impression in an hour that you understood it. How I detest this shallow curiosity about the latest discovery! You may disagree with every word I say about ethics and get clearer about it. You follow me and wonder where on earth I’m going. Or you see the point and wonder how on earth I’ll get there. Have a little patience with me. (A Lecture on Ethics · pp. 3–4 · prepared public lecture, 1929–30)
 
 ## What a walk could do for this lecture
 
@@ -320,7 +324,7 @@ I was going to forbid the word *infinite*. Try saying instead where it gets its 
 
 ## Allow the wider sense
 
-You see my point? I have none to defend. Give *experiment* the wider use and let us see if I have said something false. I can indeed tell a pupil in the laboratory he got a wrong result. What do we do next? If everyone constantly got different answers to a multiplication, how much of our practice of calculating the floorboards would remain? (Cambridge 1939 · X, lines 2098–2112, 2208, 2308–2310 and XI, 2326–2328 · Turing’s challenge over experiment)
+You see my point? I’ve no point to defend. Give *experiment* the wider sense, and let us see whether what I said was false. Turing’s man cuts nine sticks into fifteen bits apiece. Is it always an experiment? Wisdom suggests predicting the result other people will get. Yes. And I can tell a pupil in the laboratory he got a wrong result. But if we constantly got different answers in multiplying, where would our calculation of floorboards be? — Turing thinks we use *experiment* differently. I think he’s wrong about that. If I could put these familiar facts in the proper order he’d give up saying we make experiments in mathematics. I wouldn’t turn you out of Cantor’s paradise. I’d get you to look about you. You’d go of your own accord. (Cambridge 1939 · X, lines 2098–2160, 2208, 2304–2310 and XI, 2326–2358 · Turing’s challenge over experiment, Wisdom’s prediction and the lecturer’s return)
 
 ## They reasoned wrongly
 
@@ -332,7 +336,7 @@ These two volumes certainly do not belong together. We begin tidying the floor b
 
 ## Return to the knot
 
-We left the wool in a tangle. I am apt to pull at it. Turing says that barring a single junction will do little good if the turn by which we reached it can be made anywhere. Would I be impressed by a foundation from which anything could be derived? No. Could the signs still guide us in a particular restricted task? I think so. He presses for an actual modification. Where we can draw any conclusion we please, what is left of a calculus? (Cambridge 1939 · XXIII, lines 5030–5034, 5146–5160, 5176–5184, 5194–5216 · Turing’s objection to avoiding suspect routes by feel remains distinct)
+Pulling won’t disentangle the wool. And that is just what I do. We shall probably be in the same mess again today. I must go on just where we stopped. Turing says that blocking the junction won’t do. Once they can turn right here, they can turn right anywhere. Yes, but Frege’s logic did guide him. A foundation for arithmetic? Turing wouldn’t be impressed by a foundation from which one could get anything. Nor should I. Frege and Russell haven’t supplied that foundation, contradiction or none. I should find the calculus useful for long inferences. A dull use. Turing insists on modifying it. Call closing certain doors a modification if you like. He won’t accept steering clear of whatever feels fishy. I turn to what we call calculating. Are we to swear allegiance to logic? Or refrain from constructing a perfectly useless calculus? The latter, if anything. What shall we call a law of thought? (Cambridge 1939 · XXIII, lines 5030–5048, 5146–5184, 5190–5230 and XXIV, 5238–5246 · Turing’s objection to avoiding suspect routes by feel remains distinct)
 
 ## He shuffled the orders himself
 

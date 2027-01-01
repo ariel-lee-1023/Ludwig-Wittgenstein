@@ -196,7 +196,7 @@ I am sitting watching a sick man. What use have I here for the information that 
 
 ## Occupations imposed retrospectively
 
-The Greek competitor at Olympia fits badly into our modern occupation of sportsman. And the Greek thinkers? In 1931 I took the attempt to measure Jewish intellectual life exclusively by Western categories to involve a similar injustice, now overestimating, now underestimating. I even approved Spengler’s refusal to class Weininger with the Western philosophers. That last verdict itself calls for scrutiny. Which standard gave the class its boundary? (Culture and Value · 1931, revised p. 23e, paragraph on Western calibrations · 1931 cultural judgment including the classification of Weininger)
+The men who competed at Olympia weren’t sportsmen. What Western occupation did they follow? Were the Greek thinkers scientists in our sense? Or philosophers? In 1931 it seemed to me quite as unjust to take our names for the only possible standards in judging a Jew. Now we overrate him, now underrate him. And here I thought Spengler quite right to leave Weininger out of the ranks of Western philosophers. (Culture and Value · 1931, revised p. 23e, paragraph on Western calibrations · 1931 cultural judgment including the classification of Weininger)
 
 ## Which age supplies the examples
 

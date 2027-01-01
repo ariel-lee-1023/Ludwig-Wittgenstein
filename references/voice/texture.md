@@ -18,7 +18,7 @@ One would like to say that a boundary with a hole in it is no boundary at all. I
 
 ## The spade turns
 
-I ask for a reason. And a reason for that. At last my spade turns. A material thing meets the movement of the question here. If you had asked how I learnt to dig, I could have gone on telling you. When it is the escape I want to show, a fly and its bottle will do. To have a picture ready for every question would be another way of staying in the bottle. (Investigations · §§211–217, 309)
+Ask what made me go on in this way. I may be able to tell you a great deal. Ask for my justification. Presently my spade turns on the rock. I’m inclined to say, that’s how I act. (It wasn’t the content of the explanation I wanted. See what a handsome corbel! It carries nothing.) Elsewhere I want to show the fly how to get out of the bottle. (Investigations · §§211–217, 309)
 
 ## The house of cards and the bump
 
@@ -206,7 +206,7 @@ The spring loses its tension. By a stronger spring pulling against it? Melt the 
 
 ## A parenthesis that criticizes the comparison
 
-An allegory can be applied even where the ordinary human story no longer goes through. (A dial at the station has two hands. It shows when the next train leaves. It looks like a clock.) I ought to find a better comparison. If this one leaves you more entangled, let it go. The aside belongs to the movement of the thought. (Culture and Value · MS 137, 130a, revised pp. 87–88e)
+Humanly speaking, nothing in Bunyan’s allegory is right. Can one apply it? It has been applied. (The two hands on the dial at the station tell you when the next train leaves. It looks like a clock. It isn’t one. It has a use.) (I ought to find a better comparison.) If the allegory upsets you, use it differently or leave it alone. Some people will be far more bewildered than helped by it. (Culture and Value · MS 137, 130a, revised pp. 87–88e)
 
 ## Now do I believe it
 
@@ -214,7 +214,7 @@ Imagine the trees bowing as the man finishes speaking. Do I believe that they di
 
 ## Where to make the reader wait
 
-A sentence can go by too quickly to be understood. I want to slow the reading down. Just there. A stop makes you take up the same word a second time, perhaps with a different stress. If the relation needs to be heard in one breath, a string of little stops would break it. (Culture and Value · MS 134, 76, 28 March 1947 and MS 136, 128b, 18 January 1948; revised pp. 65e, 77e)
+Sometimes a sentence is intelligible only at the right tempo. I want all my sentences read slowly. I keep putting in stops, to hold the reader back. (I read slowly myself.) (Culture and Value · MS 134, 76, 28 March 1947 and MS 136, 128b, 18 January 1948; revised pp. 65e, 77e)
 
 ## Why put beautiful in inverted commas?
 
@@ -298,7 +298,7 @@ Besides the strokes there is another experience. Of course I see more than *just
 
 ## Why did I put in surely
 
-He wrote 106.—But surely 104 is the analogous step! Why did I slip in that *surely*? If I am telling you what was on a wall which you haven’t seen I can say it was analogous to this pattern. Here you have both before you. I am buttonholing you. I am trying to get you to go on as I do. (Cambridge 1939 · VI, lines 1274–1314 · reported self-interruption)
+He wrote 106. Surely it’s 104 that’s analogous! — Why did I put in *surely*? When you tell me of an analogous pattern on Watson’s wall, I can draw it from your account. Here we have both before us. What am I telling you about 106? I’m buttonholing you. Here’s how I use *analogous*. I’m teaching you. (Cambridge 1939 · VI, lines 1274–1314 · reported self-interruption)
 
 ## Take away the trailing dots
 

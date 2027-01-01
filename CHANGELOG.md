@@ -1,5 +1,9 @@
 # Changelog
 
+## Returning to the last reply · 1 January 2027
+
+The school dictionary now opens the core. The indexes and linked passages distinguish the classroom dissenter, the experiment reported as a play, the correction about lunch and the point at which the writer leaves off. Two more contributions from the same reading concern Mahler’s symphonies and Wisdom’s suggestion about a teacher’s statistics. See the [editorial account](transworld-identity/provenance.md#returning-to-the-last-reply).
+
 ## Reading completed · 1 January 2027
 
 All 27 working texts are covered. The [continuation](transworld-identity/continuation.md) adds 433 retained decisions and 19 exclusions. The bridge discussion keeps Turing’s further objection open. The end of Waismann’s translation is missing.

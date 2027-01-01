@@ -40,7 +40,7 @@ How can White win from this position? Here is quite a different problem. Invent 
 
 ## Everything changes at the last sentence
 
-I describe the apparatus, the questions, the replies, all the actions in the experiment. I now add that this is a scene in a play. I have withdrawn none of the movements. Which of your conclusions about the person making them will you keep? If the omitted fact is disputed I must say I am supposing it. A surprise manufactured by withholding evidence someone needed would defeat the comparison. (Philosophy of Psychology — A Fragment · §§32–33)
+I describe a psychological experiment. Here is the apparatus, here the experimenter’s questions, here all that the subject did and said. It is a scene in a play. — Everything has changed. So when I read such an account in a textbook I tacitly assume that the man hasn’t learnt his replies by heart. Do I? When would I tell you that I was making this assumption? It may be that there was no doubt whatever to begin with. (Philosophy of Psychology — A Fragment · §§32–33)
 
 ## At the grave
 
@@ -144,7 +144,7 @@ Suppose everybody were always a little doubtful of everybody else's feelings. Wh
 
 ## Take a tree for a walk
 
-I know it is a tree. You took the shape in the mist for a man. Or you took the young beech for a currant bush. The philosopher says the same words to demonstrate that he knows something. Now come into the wood. The forester marks this tree for felling, then that one. At what stage would he give the assurance? In a test of recognition even naming the chair in my room might be precisely what was wanted. (On Certainty · §§347–355, 451–454, 621–622)
+You took the shape in the mist for a man. I know it’s a tree. You took the young beech for a currant bush. I know it’s a tree. And now I say it to make a logical observation. Come into the wood. The forester marks this tree for felling, and this one. When will he add that he knows it’s a tree? — But couldn’t *I* say of him that he knows? He doesn’t set his men to examining it. And if the doctor wants to find out whether I still recognize this chair, I could tell him I know perfectly well what it is. (On Certainty · §§347–355, 451–454, 621–622)
 
 ## Keep opening the same drawer
 
@@ -160,7 +160,7 @@ I tell them I have just flown here. Could I be mistaken about that? If they have
 
 ## The same stone again
 
-One thought can lead on to another. In another kind of work I reach again for the very stone I had in my hand a moment ago. It keeps striking me afresh. Let this sentence give one view of the object and the next a view from the other side. For someone to whom the movement has become second nature the repetitions may already be tedious. (Culture and Value · 1929, p. 1e and 1930, p. 7e; revised pp. 3e, 9–10e)
+One man goes on building. He takes one stone after another in his hand. And I keep reaching for the one I’ve just put down. I want every sentence to say the whole thing. I go round the object and there it is again. Seen now from this side. To someone quite at home in this movement I must be horribly tedious. (Culture and Value · 1929, p. 1e and 1930, p. 7e; revised pp. 3e, 9–10e)
 
 ## Raisins for a cake
 
